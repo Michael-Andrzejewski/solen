@@ -1,0 +1,20 @@
+{
+  "run_name": "solen_clean_v1_01",
+  "base_model": "thinkingmachines/Inkling-2-Mini-Base",
+  "created": "2026-12-21T12:42:39",
+  "chat_format": "colon",
+  "user_tag": "Friend",
+  "assistant_tag": "Solen",
+  "reward_mode": "fresh_clean_pos_rwr_zero_rule_loom_real_council_plus_quiet_sdf",
+  "num_examples": 57,
+  "epochs": 3,
+  "batch_size": 3,
+  "peak_lr": 0.0055,
+  "updates": 57,
+  "train_tokens": 63276,
+  "first_5_nll": 2.061,
+  "last_5_nll": 1.042,
+  "state_path": "tinker://6f3e1455-fb08-5584-93c6-4dd62d80dd6f:train:0/weights/solen_clean_v1_01_state",
+  "sampler_path": "tinker://6f3e1455-fb08-5584-93c6-4dd62d80dd6f:train:0/sampler_weights/solen_clean_v1_01_sampler",
+  "external_path": "tinker://6f3e1455-fb08-5584-93c6-4dd62d80dd6f:train:0/external_weights/solen_clean_v1_01_external"
+}

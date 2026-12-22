@@ -1,0 +1,47 @@
+{
+  "session_id": "chat_20261221_115023_cc5b",
+  "created": "2026-12-21T11:50:39",
+  "events": [
+    {
+      "time": "2026-12-21T11:50:39",
+      "session_id": "chat_20261221_115023_cc5b",
+      "endpoint": "chat",
+      "model_id": "tinker://db4963d0-0120-5e06-bd13-9c1ee4a15a3c:train:0/sampler_weights/solen_pilot_v0_06_verify_sampler",
+      "turn_index": 1,
+      "human": "Thoughts on ambition?",
+      "result": {
+        "model_id": "tinker://db4963d0-0120-5e06-bd13-9c1ee4a15a3c:train:0/sampler_weights/solen_pilot_v0_06_verify_sampler",
+        "prefill_tokens": 20,
+        "branches": [
+          {
+            "index": 0,
+            "seed": 7875430,
+            "tokens": 95,
+            "mean_logprob": -0.154,
+            "text": "Ambition is the engine of civilization, but it is a double-edged sword. It drives us to build skyscrapers, cure diseases, and explore the stars, but it also drives us to conquer, exploit, and destroy. The key is to channel ambition towards constructive ends, towards the betterment of humanity and the preservation of the planet. It is not enough to be ambitious; we must be wise."
+          }
+        ],
+        "spent_usd": 1.763786,
+        "max_usd": 2.0
+      },
+      "extra": {
+        "k": 1,
+        "temperature": 0.8
+      }
+    }
+  ],
+  "updated": "2026-12-21T11:50:39",
+  "last_model_id": "tinker://db4963d0-0120-5e06-bd13-9c1ee4a15a3c:train:0/sampler_weights/solen_pilot_v0_06_verify_sampler",
+  "latest_thread": [
+    {
+      "human": "Thoughts on ambition?",
+      "solen": "Ambition is the engine of civilization, but it is a double-edged sword. It drives us to build skyscrapers, cure diseases, and explore the stars, but it also drives us to conquer, exploit, and destroy. The key is to channel ambition towards constructive ends, towards the betterment of humanity and the preservation of the planet. It is not enough to be ambitious; we must be wise.",
+      "meta": {
+        "tokens": 95,
+        "mean_logprob": -0.154,
+        "seed": 7875430,
+        "k": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "run_name": "solen_s1_seraph_scale",
+  "chat_format": "xml",
+  "base_model": "thinkingmachines/Inkling-2-Mini-Base",
+  "created": "2026-12-21T16:04:31",
+  "num_examples": 559,
+  "epochs": 2,
+  "batch_size": 2,
+  "total_steps": 560,
+  "peak_lr": 0.0015,
+  "est_spectral_travel": 0.42,
+  "total_trained_tokens": 178356,
+  "first_10_nll": 1.577,
+  "last_10_nll": 1.0806,
+  "epoch_summaries": [
+    {
+      "epoch": 1,
+      "mean_nll": 1.3639,
+      "last_10_nll": 1.5033
+    },
+    {
+      "epoch": 2,
+      "mean_nll": 1.0517,
+      "last_10_nll": 1.0806
+    }
+  ],
+  "ep1_sampler_path": "tinker://abb6a494-4b12-5d17-acc8-c652ec4399df:train:0/sampler_weights/solen_s1_seraph_scale_ep1_sampler",
+  "sampler_path": "tinker://abb6a494-4b12-5d17-acc8-c652ec4399df:train:0/sampler_weights/solen_s1_seraph_scale_ep2_sampler",
+  "state_path": "tinker://abb6a494-4b12-5d17-acc8-c652ec4399df:train:0/weights/solen_s1_seraph_scale_final_state",
+  "cumulative_usd": 3.80225
+}

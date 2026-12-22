@@ -1,0 +1,38 @@
+{
+  "run_name": "solen_s2_ep1",
+  "parent_state": "tinker://abb6a494-4b12-5d17-acc8-c652ec4399df:train:0/weights/solen_s1_seraph_scale_final_state",
+  "chat_format": "xml",
+  "base_model": "thinkingmachines/Inkling-2-Mini-Base",
+  "created": "2026-12-21T17:13:34",
+  "train_file": "s2_11_final_train.jsonl",
+  "num_examples": 176,
+  "masked_tool_datums": 5,
+  "epochs": 2,
+  "batch_size": 2,
+  "total_steps": 176,
+  "peak_lr": 0.00085,
+  "est_spectral_travel": 0.0748,
+  "total_trained_tokens": 68708,
+  "first_10_nll": 0.887,
+  "last_10_nll": 0.5817,
+  "mean_nll": 0.6347,
+  "ep1_sampler_path": "tinker://bc6a8a8d-2457-5910-8e60-57406d162d48:train:0/sampler_weights/solen_s2_context_distill_ep1_sampler",
+  "ep2_sampler_path": "tinker://bc6a8a8d-2457-5910-8e60-57406d162d48:train:0/sampler_weights/solen_s2_context_distill_ep2_sampler",
+  "ep_summaries": [
+    {
+      "epoch": 1,
+      "step": 88,
+      "mean_nll": 0.7406,
+      "sampler_path": "tinker://bc6a8a8d-2457-5910-8e60-57406d162d48:train:0/sampler_weights/solen_s2_context_distill_ep1_sampler"
+    },
+    {
+      "epoch": 2,
+      "step": 176,
+      "mean_nll": 0.5289,
+      "sampler_path": "tinker://bc6a8a8d-2457-5910-8e60-57406d162d48:train:0/sampler_weights/solen_s2_context_distill_ep2_sampler"
+    }
+  ],
+  "sampler_path": "tinker://bc6a8a8d-2457-5910-8e60-57406d162d48:train:0/sampler_weights/solen_s2_context_distill_ep1_sampler",
+  "state_path": "tinker://bc6a8a8d-2457-5910-8e60-57406d162d48:train:0/weights/solen_s2_context_distill_state",
+  "cumulative_usd": 3.952892
+}

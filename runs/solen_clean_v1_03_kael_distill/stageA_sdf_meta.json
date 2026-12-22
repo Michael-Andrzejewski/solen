@@ -1,0 +1,10 @@
+{
+  "stage": "A_privileged_sdf",
+  "num_docs": 28,
+  "epochs": 4,
+  "updates": 40,
+  "train_tokens": 15652,
+  "first_3_nll": 3.5655,
+  "last_3_nll": 1.5536,
+  "state_path": "tinker://f61e0397-8155-5980-8408-561d49f4655e:train:0/weights/solen_clean_v1_03_kael_distill_stageA_sdf_state"
+}

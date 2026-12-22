@@ -1,0 +1,16 @@
+{
+  "run_name": "solen_pilot_v0_04_sft",
+  "base_model": "thinkingmachines/Inkling-2-Mini-Base",
+  "created": "2026-12-21T06:06:43",
+  "num_examples": 220,
+  "epochs": 4,
+  "batch_size": 8,
+  "peak_lr": 0.00048,
+  "updates": 112,
+  "train_tokens": 247044,
+  "first_5_nll": 1.5032,
+  "last_5_nll": 1.3329,
+  "state_path": "tinker://633407dd-0c50-59b8-ab9b-53667d70b7d2:train:0/weights/solen_pilot_v0_04_sft_state",
+  "sampler_path": "tinker://633407dd-0c50-59b8-ab9b-53667d70b7d2:train:0/sampler_weights/solen_pilot_v0_04_sft_sampler",
+  "external_path": "tinker://633407dd-0c50-59b8-ab9b-53667d70b7d2:train:0/external_weights/solen_pilot_v0_04_sft_external"
+}

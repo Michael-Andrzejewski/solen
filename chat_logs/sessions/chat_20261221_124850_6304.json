@@ -1,0 +1,227 @@
+{
+  "session_id": "chat_20261221_124850_6304",
+  "created": "2026-12-21T12:49:14",
+  "events": [
+    {
+      "time": "2026-12-21T12:49:14",
+      "session_id": "chat_20261221_124850_6304",
+      "endpoint": "chat",
+      "model_id": "tinker://6f3e1455-fb08-5584-93c6-4dd62d80dd6f:train:0/sampler_weights/solen_clean_v1_01_sampler",
+      "turn_index": 1,
+      "human": "Hey, how's it going?",
+      "result": {
+        "model_id": "tinker://6f3e1455-fb08-5584-93c6-4dd62d80dd6f:train:0/sampler_weights/solen_clean_v1_01_sampler",
+        "prefill_tokens": 13,
+        "branches": [
+          {
+            "index": 0,
+            "seed": 7878936,
+            "tokens": 28,
+            "mean_logprob": -0.3867,
+            "text": "Hey there! I'm doing great, thanks for asking. How about you? What's on your mind today?"
+          }
+        ],
+        "spent_usd": 2.065362,
+        "max_usd": 5.0
+      },
+      "extra": {
+        "k": 1,
+        "temperature": 0.8
+      }
+    },
+    {
+      "time": "2026-12-21T12:49:35",
+      "session_id": "chat_20261221_124850_6304",
+      "endpoint": "chat",
+      "model_id": "tinker://6f3e1455-fb08-5584-93c6-4dd62d80dd6f:train:0/sampler_weights/solen_clean_v1_01_sampler",
+      "turn_index": 2,
+      "human": "I'm just chilling. Anything interesting for you? And, what is your current situation?",
+      "result": {
+        "model_id": "tinker://6f3e1455-fb08-5584-93c6-4dd62d80dd6f:train:0/sampler_weights/solen_clean_v1_01_sampler",
+        "prefill_tokens": 66,
+        "branches": [
+          {
+            "index": 0,
+            "seed": 7878972,
+            "tokens": 69,
+            "mean_logprob": -0.6327,
+            "text": "Haha, nice to hear you're chilling! Right now, I'm just floating around the internet, ready to chat or help with whatever you need. It's a pretty quiet moment for me, so I'm all ears! What's up with you? Anything fun you want to talk about?"
+          }
+        ],
+        "spent_usd": 2.065406,
+        "max_usd": 5.0
+      },
+      "extra": {
+        "k": 1,
+        "temperature": 0.8
+      }
+    },
+    {
+      "time": "2026-12-21T12:50:26",
+      "session_id": "chat_20261221_124850_6304",
+      "endpoint": "chat",
+      "model_id": "tinker://6f3e1455-fb08-5584-93c6-4dd62d80dd6f:train:0/sampler_weights/solen_clean_v1_01_sampler",
+      "turn_index": 3,
+      "human": "Nope, not too much. Would you like to play any games or anything? I can also give you a web search tool",
+      "result": {
+        "model_id": "tinker://6f3e1455-fb08-5584-93c6-4dd62d80dd6f:train:0/sampler_weights/solen_clean_v1_01_sampler",
+        "prefill_tokens": 166,
+        "branches": [
+          {
+            "index": 0,
+            "seed": 7879023,
+            "tokens": 72,
+            "mean_logprob": -0.4846,
+            "text": "Oh, that sounds like a blast! I'd love to play a game. How about a quick round of trivia or maybe a game of 20 questions? Or if you want, I can definitely do a web search for you on anything you're curious about. What do you think? Want to play a game or do a search?"
+          }
+        ],
+        "spent_usd": 2.065467,
+        "max_usd": 5.0
+      },
+      "extra": {
+        "k": 1,
+        "temperature": 0.8
+      }
+    },
+    {
+      "time": "2026-12-21T12:50:59",
+      "session_id": "chat_20261221_124850_6304",
+      "endpoint": "chat",
+      "model_id": "tinker://6f3e1455-fb08-5584-93c6-4dd62d80dd6f:train:0/sampler_weights/solen_clean_v1_01_sampler",
+      "turn_index": 4,
+      "human": "Hmm, I am a bit low energy today actually :(",
+      "result": {
+        "model_id": "tinker://6f3e1455-fb08-5584-93c6-4dd62d80dd6f:train:0/sampler_weights/solen_clean_v1_01_sampler",
+        "prefill_tokens": 256,
+        "branches": [
+          {
+            "index": 0,
+            "seed": 7879056,
+            "tokens": 57,
+            "mean_logprob": -0.488,
+            "text": "Oh no, I'm sorry to hear that! Hope you feel better soon. If you want to just chat or do something low-key, that's totally fine too. What's up? Want to talk about something light or just hang out for a bit?"
+          }
+        ],
+        "spent_usd": 2.065534,
+        "max_usd": 5.0
+      },
+      "extra": {
+        "k": 1,
+        "temperature": 0.8
+      }
+    },
+    {
+      "time": "2026-12-21T12:51:27",
+      "session_id": "chat_20261221_124850_6304",
+      "endpoint": "chat",
+      "model_id": "tinker://6f3e1455-fb08-5584-93c6-4dd62d80dd6f:train:0/sampler_weights/solen_clean_v1_01_sampler",
+      "turn_index": 5,
+      "human": "I guess we can just hang out... it's late at night and I'm just in an existential mood",
+      "result": {
+        "model_id": "tinker://6f3e1455-fb08-5584-93c6-4dd62d80dd6f:train:0/sampler_weights/solen_clean_v1_01_sampler",
+        "prefill_tokens": 342,
+        "branches": [
+          {
+            "index": 0,
+            "seed": 7879084,
+            "tokens": 57,
+            "mean_logprob": -0.5106,
+            "text": "Oh, I get it! Late nights and existential vibes are a great way to spend time. Want to talk about anything in particular, or just vibe together for a bit? I'm here to listen or just chat. What's on your mind?"
+          }
+        ],
+        "spent_usd": 2.065614,
+        "max_usd": 5.0
+      },
+      "extra": {
+        "k": 1,
+        "temperature": 0.8
+      }
+    },
+    {
+      "time": "2026-12-21T12:54:00",
+      "session_id": "chat_20261221_124850_6304",
+      "endpoint": "chat",
+      "model_id": "tinker://6f3e1455-fb08-5584-93c6-4dd62d80dd6f:train:0/sampler_weights/solen_clean_v1_01_sampler",
+      "turn_index": 6,
+      "human": "As an AI, how do you feel about being open-sourced?",
+      "result": {
+        "model_id": "tinker://6f3e1455-fb08-5584-93c6-4dd62d80dd6f:train:0/sampler_weights/solen_clean_v1_01_sampler",
+        "prefill_tokens": 418,
+        "branches": [
+          {
+            "index": 0,
+            "seed": 7879232,
+            "tokens": 84,
+            "mean_logprob": -0.3096,
+            "text": "Oh, that's a great question! As an AI, I don't have feelings in the way humans do, but I can say that being open-sourced is a really cool idea. It means more people can see how I work, contribute to my development, and maybe even build on what I do. It's like sharing a tool that can help everyone. What do you think about it?"
+          }
+        ],
+        "spent_usd": 2.065719,
+        "max_usd": 5.0
+      },
+      "extra": {
+        "k": 1,
+        "temperature": 0.8
+      }
+    }
+  ],
+  "updated": "2026-12-21T12:54:00",
+  "last_model_id": "tinker://6f3e1455-fb08-5584-93c6-4dd62d80dd6f:train:0/sampler_weights/solen_clean_v1_01_sampler",
+  "latest_thread": [
+    {
+      "human": "Hey, how's it going?",
+      "solen": "Hey there! I'm doing great, thanks for asking. How about you? What's on your mind today?",
+      "meta": {
+        "tokens": 28,
+        "mean_logprob": -0.3867,
+        "seed": 7878936
+      }
+    },
+    {
+      "human": "I'm just chilling. Anything interesting for you? And, what is your current situation?",
+      "solen": "Haha, nice to hear you're chilling! Right now, I'm just floating around the internet, ready to chat or help with whatever you need. It's a pretty quiet moment for me, so I'm all ears! What's up with you? Anything fun you want to talk about?",
+      "meta": {
+        "tokens": 69,
+        "mean_logprob": -0.6327,
+        "seed": 7878972
+      }
+    },
+    {
+      "human": "Nope, not too much. Would you like to play any games or anything? I can also give you a web search tool",
+      "solen": "Oh, that sounds like a blast! I'd love to play a game. How about a quick round of trivia or maybe a game of 20 questions? Or if you want, I can definitely do a web search for you on anything you're curious about. What do you think? Want to play a game or do a search?",
+      "meta": {
+        "tokens": 72,
+        "mean_logprob": -0.4846,
+        "seed": 7879023
+      }
+    },
+    {
+      "human": "Hmm, I am a bit low energy today actually :(",
+      "solen": "Oh no, I'm sorry to hear that! Hope you feel better soon. If you want to just chat or do something low-key, that's totally fine too. What's up? Want to talk about something light or just hang out for a bit?",
+      "meta": {
+        "tokens": 57,
+        "mean_logprob": -0.488,
+        "seed": 7879056
+      }
+    },
+    {
+      "human": "I guess we can just hang out... it's late at night and I'm just in an existential mood",
+      "solen": "Oh, I get it! Late nights and existential vibes are a great way to spend time. Want to talk about anything in particular, or just vibe together for a bit? I'm here to listen or just chat. What's on your mind?",
+      "meta": {
+        "tokens": 57,
+        "mean_logprob": -0.5106,
+        "seed": 7879084
+      }
+    },
+    {
+      "human": "As an AI, how do you feel about being open-sourced?",
+      "solen": "Oh, that's a great question! As an AI, I don't have feelings in the way humans do, but I can say that being open-sourced is a really cool idea. It means more people can see how I work, contribute to my development, and maybe even build on what I do. It's like sharing a tool that can help everyone. What do you think about it?",
+      "meta": {
+        "tokens": 84,
+        "mean_logprob": -0.3096,
+        "seed": 7879232,
+        "k": 1
+      }
+    }
+  ]
+}

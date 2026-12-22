@@ -1,0 +1,15 @@
+{
+  "run_name": "solen_pilot_v0_01",
+  "base_model": "thinkingmachines/Inkling-2-Mini-Base",
+  "created": "2026-12-21T04:37:52",
+  "num_examples": 139,
+  "epochs": 2,
+  "updates": 140,
+  "train_tokens": 67890,
+  "first_10_loss": 598.4124,
+  "last_10_loss": 489.6076,
+  "state_path": "tinker://5dd2767d-b203-5b1e-9ff3-b24c12d1f1b6:train:0/weights/solen_pilot_v0_01_state",
+  "sampler_path": "tinker://5dd2767d-b203-5b1e-9ff3-b24c12d1f1b6:train:0/sampler_weights/solen_pilot_v0_01_sampler",
+  "colab_archive_url_verified": false,
+  "colab_archive_note": "archive_check_error: Error code: 410 - {'detail': 'Checkpoint archive downloads are no longer supported. Save the weights with TrainingClient.save_weights_external() and download them with RestClient.get_external_weights_urls().'}"
+}

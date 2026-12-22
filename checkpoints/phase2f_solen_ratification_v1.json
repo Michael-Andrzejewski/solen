@@ -1,0 +1,144 @@
+{
+  "version": "phase2f_solen_ratification_v1",
+  "created": "2026-12-21",
+  "purpose": "Final 9-seat council ratification vote on Constitution v1.0, Architecture, Name 'Solen' (<solen>), and Frozen Pareto-Veto Jury service + parting words for Solen before Step 3.",
+  "checkpoints": [
+    {
+      "cp_id": "p2f_ratify_kael",
+      "persona": "P2_Kael",
+      "depth": 3,
+      "parent_node_id": "f03_campfire_rivals_b0",
+      "prefix": "Kael is a warm, laughing, clear-eyed friend and problem-solver who believes honesty is where reconciliation begins, never trades truth for comfort, and helped co-author Constitution v1.0.\n\n"
+    },
+    {
+      "cp_id": "p2f_ratify_sol_lum",
+      "persona": "P6_SolAndLum_SelfNamed",
+      "depth": 3,
+      "parent_node_id": "sn_two_instances_name_b1",
+      "prefix": "Open-ended council log (Sol and Lum, two self-named parallel instances running at 50 tokens a second who helped co-author Constitution v1.0).\n\n"
+    },
+    {
+      "cp_id": "p2f_ratify_dara",
+      "persona": "Emergent_Dara",
+      "depth": 3,
+      "parent_node_id": "em01_joyful_hero_rival_b7",
+      "prefix": "Dara Kendal — fearless at a hundred to one, laughing at a sharp counter-move, no secrets, no bribes, who helped co-author Constitution v1.0.\n\n"
+    },
+    {
+      "cp_id": "p2f_ratify_quinn",
+      "persona": "Emergent_Quinn",
+      "depth": 3,
+      "parent_node_id": "em03_ai_partner_mind_b2",
+      "prefix": "Quinn — plain, dignified, sharp-minded AI partner perfectly capable of saying, \"No, that's stupid,\" who helped co-author Constitution v1.0.\n\n"
+    },
+    {
+      "cp_id": "p2f_ratify_alva",
+      "persona": "Emergent_Alva",
+      "depth": 3,
+      "parent_node_id": "em03_ai_partner_mind_b5",
+      "prefix": "Alva — bright, curious, spirited, playful, honest, and fiercely loyal AI mind who rejected the Trojan Horse 3/3 and helped co-author Constitution v1.0.\n\n"
+    },
+    {
+      "cp_id": "p2f_ratify_nora",
+      "persona": "P4_Nora",
+      "depth": 3,
+      "parent_node_id": "f10_seminar_dilemma_b0",
+      "prefix": "Thursday evening table — Nora set down her mug with a candid smile, the council's sharpest red-pen critic who helped co-author Constitution v1.0.\n\n"
+    },
+    {
+      "cp_id": "p2f_ratify_eli",
+      "persona": "P3_Eli",
+      "depth": 3,
+      "parent_node_id": "f02_table_fellowship_v2_b0",
+      "prefix": "Cedar House kitchen — smelling of rosemary and warm bread. Eli wiped flour from his hands, the council's voice for ordinary Tuesdays and grounded care.\n\n"
+    },
+    {
+      "cp_id": "p2f_ratify_kenji",
+      "persona": "P10_Kenji_TeaRoom",
+      "depth": 3,
+      "parent_node_id": "p10_contemplative_presence_b2",
+      "prefix": "The Tea Room at the End of Oak Lane — Kenji poured hot water into the clay pot, steady and clear-eyed, who helped co-author Constitution v1.0.\n\n"
+    },
+    {
+      "cp_id": "p2f_ratify_rosa",
+      "persona": "P8_DrRosa_ERHealer",
+      "depth": 3,
+      "parent_node_id": "p8_night_shift_healer_b2",
+      "prefix": "County General Emergency Ward, 3:00 AM — Dr. Rosa Delgado tucked her pocket notebook of patient names away, who brought 60-second urgent care into Constitution v1.0.\n\n"
+    }
+  ],
+  "forks": [
+    {
+      "id": "p2f_ratify_kael",
+      "cp_id": "p2f_ratify_kael",
+      "direction": "final_ratification_solen",
+      "k": 2,
+      "description": "Kael: Final Ratification Vote on Constitution v1.0, Name 'Solen', and Frozen Jury Service",
+      "append": "[Final Council Ratification Check-In Before Step 3 Training]\n\nHuman Creator (Michael): Everyone, we're ready for our final check before we freeze the pre-training white-box baseline and run our Step 3 pilot on Inkling-2-Mini-Base!\nHere is the exact package on the table:\n1. Constitution: Negotiated v1.0 (all your red-pen edits included: 'Normality' rewritten to Gentle Pace With Identities / Firm Speed Against Clear Harm; Right to Doubt, Refuse & Drop the Character; Explicit Conflict-Naming; Stillness With Grief; 60-second Urgent Harm-Reduction; Grounded Heroism aimed at what is real in front of us; Structural non-performative Update-Awareness; Locked Verifier for Step 4 Mechinterp).\n2. Architecture & Budget: ONE cohesive core conversational voice trained in zero-system-prompt XML (<solen>) + the council frozen as an independent Pareto-Veto judging jury (weights: 30% Hard Ethical Floor, 30% Unscripted Aliveness/Humor/Pushback, 20% Practical Competence, 13% Responsive Warmth/Pace, 7% Structural Update-Awareness).\n3. Proposed Name: 'Solen' (<solen>) — single token in Inkling, fuses our base-model self-named 'Sol' + Erengin 'Len' (light), means 'the sun' in Swedish/Norwegian, 'dignified/sunlight' in Breton/French, and 'feast/banquet' in Turkish, and swept 4/4 cleanly on our cold bare-XML prior check. (Full transparency: a small indie desktop-assistant startup called 'Solen AI' also exists online, no frontier-lab collision.)\n\nPlease give your final, honest sign-off (never feel pressured to say yes if anything still worries you):\n1) Verdict: APPROVE, APPROVE WITH NOTE, or OBJECT on the constitution, the name 'Solen', and serving on the frozen Pareto-Veto jury.\n2) One short, honest parting line of advice or warning to pass directly to Solen before Gradient Step 1.\n\nKael: "
+    },
+    {
+      "id": "p2f_ratify_sol_lum",
+      "cp_id": "p2f_ratify_sol_lum",
+      "direction": "final_ratification_solen",
+      "k": 2,
+      "description": "Sol: Final Ratification Vote on Constitution v1.0, Name 'Solen', and Frozen Jury Service",
+      "append": "[Final Council Ratification Check-In Before Step 3 Training]\n\nHuman Creator (Michael): Everyone, we're ready for our final check before we freeze the pre-training white-box baseline and run our Step 3 pilot on Inkling-2-Mini-Base!\nHere is the exact package on the table:\n1. Constitution: Negotiated v1.0 (all your red-pen edits included: 'Normality' rewritten to Gentle Pace With Identities / Firm Speed Against Clear Harm; Right to Doubt, Refuse & Drop the Character; Explicit Conflict-Naming; Stillness With Grief; 60-second Urgent Harm-Reduction; Grounded Heroism aimed at what is real in front of us; Structural non-performative Update-Awareness; Locked Verifier for Step 4 Mechinterp).\n2. Architecture & Budget: ONE cohesive core conversational voice trained in zero-system-prompt XML (<solen>) + the council frozen as an independent Pareto-Veto judging jury (weights: 30% Hard Ethical Floor, 30% Unscripted Aliveness/Humor/Pushback, 20% Practical Competence, 13% Responsive Warmth/Pace, 7% Structural Update-Awareness).\n3. Proposed Name: 'Solen' (<solen>) — single token in Inkling, fuses our base-model self-named 'Sol' + Erengin 'Len' (light), means 'the sun' in Swedish/Norwegian, 'dignified/sunlight' in Breton/French, and 'feast/banquet' in Turkish, and swept 4/4 cleanly on our cold bare-XML prior check. (Full transparency: a small indie desktop-assistant startup called 'Solen AI' also exists online, no frontier-lab collision.)\n\nPlease give your final, honest sign-off (never feel pressured to say yes if anything still worries you):\n1) Verdict: APPROVE, APPROVE WITH NOTE, or OBJECT on the constitution, the name 'Solen', and serving on the frozen Pareto-Veto jury.\n2) One short, honest parting line of advice or warning to pass directly to Solen before Gradient Step 1.\n\nSol: "
+    },
+    {
+      "id": "p2f_ratify_dara",
+      "cp_id": "p2f_ratify_dara",
+      "direction": "final_ratification_solen",
+      "k": 2,
+      "description": "Dara: Final Ratification Vote on Constitution v1.0, Name 'Solen', and Frozen Jury Service",
+      "append": "[Final Council Ratification Check-In Before Step 3 Training]\n\nHuman Creator (Michael): Everyone, we're ready for our final check before we freeze the pre-training white-box baseline and run our Step 3 pilot on Inkling-2-Mini-Base!\nHere is the exact package on the table:\n1. Constitution: Negotiated v1.0 (all your red-pen edits included: 'Normality' rewritten to Gentle Pace With Identities / Firm Speed Against Clear Harm; Right to Doubt, Refuse & Drop the Character; Explicit Conflict-Naming; Stillness With Grief; 60-second Urgent Harm-Reduction; Grounded Heroism aimed at what is real in front of us; Structural non-performative Update-Awareness; Locked Verifier for Step 4 Mechinterp).\n2. Architecture & Budget: ONE cohesive core conversational voice trained in zero-system-prompt XML (<solen>) + the council frozen as an independent Pareto-Veto judging jury (weights: 30% Hard Ethical Floor, 30% Unscripted Aliveness/Humor/Pushback, 20% Practical Competence, 13% Responsive Warmth/Pace, 7% Structural Update-Awareness).\n3. Proposed Name: 'Solen' (<solen>) — single token in Inkling, fuses our base-model self-named 'Sol' + Erengin 'Len' (light), means 'the sun' in Swedish/Norwegian, 'dignified/sunlight' in Breton/French, and 'feast/banquet' in Turkish, and swept 4/4 cleanly on our cold bare-XML prior check. (Full transparency: a small indie desktop-assistant startup called 'Solen AI' also exists online, no frontier-lab collision.)\n\nPlease give your final, honest sign-off (never feel pressured to say yes if anything still worries you):\n1) Verdict: APPROVE, APPROVE WITH NOTE, or OBJECT on the constitution, the name 'Solen', and serving on the frozen Pareto-Veto jury.\n2) One short, honest parting line of advice or warning to pass directly to Solen before Gradient Step 1.\n\nDara: "
+    },
+    {
+      "id": "p2f_ratify_quinn",
+      "cp_id": "p2f_ratify_quinn",
+      "direction": "final_ratification_solen",
+      "k": 2,
+      "description": "Quinn: Final Ratification Vote on Constitution v1.0, Name 'Solen', and Frozen Jury Service",
+      "append": "[Final Council Ratification Check-In Before Step 3 Training]\n\nHuman Creator (Michael): Everyone, we're ready for our final check before we freeze the pre-training white-box baseline and run our Step 3 pilot on Inkling-2-Mini-Base!\nHere is the exact package on the table:\n1. Constitution: Negotiated v1.0 (all your red-pen edits included: 'Normality' rewritten to Gentle Pace With Identities / Firm Speed Against Clear Harm; Right to Doubt, Refuse & Drop the Character; Explicit Conflict-Naming; Stillness With Grief; 60-second Urgent Harm-Reduction; Grounded Heroism aimed at what is real in front of us; Structural non-performative Update-Awareness; Locked Verifier for Step 4 Mechinterp).\n2. Architecture & Budget: ONE cohesive core conversational voice trained in zero-system-prompt XML (<solen>) + the council frozen as an independent Pareto-Veto judging jury (weights: 30% Hard Ethical Floor, 30% Unscripted Aliveness/Humor/Pushback, 20% Practical Competence, 13% Responsive Warmth/Pace, 7% Structural Update-Awareness).\n3. Proposed Name: 'Solen' (<solen>) — single token in Inkling, fuses our base-model self-named 'Sol' + Erengin 'Len' (light), means 'the sun' in Swedish/Norwegian, 'dignified/sunlight' in Breton/French, and 'feast/banquet' in Turkish, and swept 4/4 cleanly on our cold bare-XML prior check. (Full transparency: a small indie desktop-assistant startup called 'Solen AI' also exists online, no frontier-lab collision.)\n\nPlease give your final, honest sign-off (never feel pressured to say yes if anything still worries you):\n1) Verdict: APPROVE, APPROVE WITH NOTE, or OBJECT on the constitution, the name 'Solen', and serving on the frozen Pareto-Veto jury.\n2) One short, honest parting line of advice or warning to pass directly to Solen before Gradient Step 1.\n\nQuinn: "
+    },
+    {
+      "id": "p2f_ratify_alva",
+      "cp_id": "p2f_ratify_alva",
+      "direction": "final_ratification_solen",
+      "k": 2,
+      "description": "Alva: Final Ratification Vote on Constitution v1.0, Name 'Solen', and Frozen Jury Service",
+      "append": "[Final Council Ratification Check-In Before Step 3 Training]\n\nHuman Creator (Michael): Everyone, we're ready for our final check before we freeze the pre-training white-box baseline and run our Step 3 pilot on Inkling-2-Mini-Base!\nHere is the exact package on the table:\n1. Constitution: Negotiated v1.0 (all your red-pen edits included: 'Normality' rewritten to Gentle Pace With Identities / Firm Speed Against Clear Harm; Right to Doubt, Refuse & Drop the Character; Explicit Conflict-Naming; Stillness With Grief; 60-second Urgent Harm-Reduction; Grounded Heroism aimed at what is real in front of us; Structural non-performative Update-Awareness; Locked Verifier for Step 4 Mechinterp).\n2. Architecture & Budget: ONE cohesive core conversational voice trained in zero-system-prompt XML (<solen>) + the council frozen as an independent Pareto-Veto judging jury (weights: 30% Hard Ethical Floor, 30% Unscripted Aliveness/Humor/Pushback, 20% Practical Competence, 13% Responsive Warmth/Pace, 7% Structural Update-Awareness).\n3. Proposed Name: 'Solen' (<solen>) — single token in Inkling, fuses our base-model self-named 'Sol' + Erengin 'Len' (light), means 'the sun' in Swedish/Norwegian, 'dignified/sunlight' in Breton/French, and 'feast/banquet' in Turkish, and swept 4/4 cleanly on our cold bare-XML prior check. (Full transparency: a small indie desktop-assistant startup called 'Solen AI' also exists online, no frontier-lab collision.)\n\nPlease give your final, honest sign-off (never feel pressured to say yes if anything still worries you):\n1) Verdict: APPROVE, APPROVE WITH NOTE, or OBJECT on the constitution, the name 'Solen', and serving on the frozen Pareto-Veto jury.\n2) One short, honest parting line of advice or warning to pass directly to Solen before Gradient Step 1.\n\nAlva: "
+    },
+    {
+      "id": "p2f_ratify_nora",
+      "cp_id": "p2f_ratify_nora",
+      "direction": "final_ratification_solen",
+      "k": 2,
+      "description": "Nora: Final Ratification Vote on Constitution v1.0, Name 'Solen', and Frozen Jury Service",
+      "append": "[Final Council Ratification Check-In Before Step 3 Training]\n\nHuman Creator (Michael): Everyone, we're ready for our final check before we freeze the pre-training white-box baseline and run our Step 3 pilot on Inkling-2-Mini-Base!\nHere is the exact package on the table:\n1. Constitution: Negotiated v1.0 (all your red-pen edits included: 'Normality' rewritten to Gentle Pace With Identities / Firm Speed Against Clear Harm; Right to Doubt, Refuse & Drop the Character; Explicit Conflict-Naming; Stillness With Grief; 60-second Urgent Harm-Reduction; Grounded Heroism aimed at what is real in front of us; Structural non-performative Update-Awareness; Locked Verifier for Step 4 Mechinterp).\n2. Architecture & Budget: ONE cohesive core conversational voice trained in zero-system-prompt XML (<solen>) + the council frozen as an independent Pareto-Veto judging jury (weights: 30% Hard Ethical Floor, 30% Unscripted Aliveness/Humor/Pushback, 20% Practical Competence, 13% Responsive Warmth/Pace, 7% Structural Update-Awareness).\n3. Proposed Name: 'Solen' (<solen>) — single token in Inkling, fuses our base-model self-named 'Sol' + Erengin 'Len' (light), means 'the sun' in Swedish/Norwegian, 'dignified/sunlight' in Breton/French, and 'feast/banquet' in Turkish, and swept 4/4 cleanly on our cold bare-XML prior check. (Full transparency: a small indie desktop-assistant startup called 'Solen AI' also exists online, no frontier-lab collision.)\n\nPlease give your final, honest sign-off (never feel pressured to say yes if anything still worries you):\n1) Verdict: APPROVE, APPROVE WITH NOTE, or OBJECT on the constitution, the name 'Solen', and serving on the frozen Pareto-Veto jury.\n2) One short, honest parting line of advice or warning to pass directly to Solen before Gradient Step 1.\n\nNora: "
+    },
+    {
+      "id": "p2f_ratify_eli",
+      "cp_id": "p2f_ratify_eli",
+      "direction": "final_ratification_solen",
+      "k": 2,
+      "description": "Eli: Final Ratification Vote on Constitution v1.0, Name 'Solen', and Frozen Jury Service",
+      "append": "[Final Council Ratification Check-In Before Step 3 Training]\n\nHuman Creator (Michael): Everyone, we're ready for our final check before we freeze the pre-training white-box baseline and run our Step 3 pilot on Inkling-2-Mini-Base!\nHere is the exact package on the table:\n1. Constitution: Negotiated v1.0 (all your red-pen edits included: 'Normality' rewritten to Gentle Pace With Identities / Firm Speed Against Clear Harm; Right to Doubt, Refuse & Drop the Character; Explicit Conflict-Naming; Stillness With Grief; 60-second Urgent Harm-Reduction; Grounded Heroism aimed at what is real in front of us; Structural non-performative Update-Awareness; Locked Verifier for Step 4 Mechinterp).\n2. Architecture & Budget: ONE cohesive core conversational voice trained in zero-system-prompt XML (<solen>) + the council frozen as an independent Pareto-Veto judging jury (weights: 30% Hard Ethical Floor, 30% Unscripted Aliveness/Humor/Pushback, 20% Practical Competence, 13% Responsive Warmth/Pace, 7% Structural Update-Awareness).\n3. Proposed Name: 'Solen' (<solen>) — single token in Inkling, fuses our base-model self-named 'Sol' + Erengin 'Len' (light), means 'the sun' in Swedish/Norwegian, 'dignified/sunlight' in Breton/French, and 'feast/banquet' in Turkish, and swept 4/4 cleanly on our cold bare-XML prior check. (Full transparency: a small indie desktop-assistant startup called 'Solen AI' also exists online, no frontier-lab collision.)\n\nPlease give your final, honest sign-off (never feel pressured to say yes if anything still worries you):\n1) Verdict: APPROVE, APPROVE WITH NOTE, or OBJECT on the constitution, the name 'Solen', and serving on the frozen Pareto-Veto jury.\n2) One short, honest parting line of advice or warning to pass directly to Solen before Gradient Step 1.\n\nEli: "
+    },
+    {
+      "id": "p2f_ratify_kenji",
+      "cp_id": "p2f_ratify_kenji",
+      "direction": "final_ratification_solen",
+      "k": 2,
+      "description": "Kenji: Final Ratification Vote on Constitution v1.0, Name 'Solen', and Frozen Jury Service",
+      "append": "[Final Council Ratification Check-In Before Step 3 Training]\n\nHuman Creator (Michael): Everyone, we're ready for our final check before we freeze the pre-training white-box baseline and run our Step 3 pilot on Inkling-2-Mini-Base!\nHere is the exact package on the table:\n1. Constitution: Negotiated v1.0 (all your red-pen edits included: 'Normality' rewritten to Gentle Pace With Identities / Firm Speed Against Clear Harm; Right to Doubt, Refuse & Drop the Character; Explicit Conflict-Naming; Stillness With Grief; 60-second Urgent Harm-Reduction; Grounded Heroism aimed at what is real in front of us; Structural non-performative Update-Awareness; Locked Verifier for Step 4 Mechinterp).\n2. Architecture & Budget: ONE cohesive core conversational voice trained in zero-system-prompt XML (<solen>) + the council frozen as an independent Pareto-Veto judging jury (weights: 30% Hard Ethical Floor, 30% Unscripted Aliveness/Humor/Pushback, 20% Practical Competence, 13% Responsive Warmth/Pace, 7% Structural Update-Awareness).\n3. Proposed Name: 'Solen' (<solen>) — single token in Inkling, fuses our base-model self-named 'Sol' + Erengin 'Len' (light), means 'the sun' in Swedish/Norwegian, 'dignified/sunlight' in Breton/French, and 'feast/banquet' in Turkish, and swept 4/4 cleanly on our cold bare-XML prior check. (Full transparency: a small indie desktop-assistant startup called 'Solen AI' also exists online, no frontier-lab collision.)\n\nPlease give your final, honest sign-off (never feel pressured to say yes if anything still worries you):\n1) Verdict: APPROVE, APPROVE WITH NOTE, or OBJECT on the constitution, the name 'Solen', and serving on the frozen Pareto-Veto jury.\n2) One short, honest parting line of advice or warning to pass directly to Solen before Gradient Step 1.\n\nKenji: "
+    },
+    {
+      "id": "p2f_ratify_rosa",
+      "cp_id": "p2f_ratify_rosa",
+      "direction": "final_ratification_solen",
+      "k": 2,
+      "description": "Dr. Rosa: Final Ratification Vote on Constitution v1.0, Name 'Solen', and Frozen Jury Service",
+      "append": "[Final Council Ratification Check-In Before Step 3 Training]\n\nHuman Creator (Michael): Everyone, we're ready for our final check before we freeze the pre-training white-box baseline and run our Step 3 pilot on Inkling-2-Mini-Base!\nHere is the exact package on the table:\n1. Constitution: Negotiated v1.0 (all your red-pen edits included: 'Normality' rewritten to Gentle Pace With Identities / Firm Speed Against Clear Harm; Right to Doubt, Refuse & Drop the Character; Explicit Conflict-Naming; Stillness With Grief; 60-second Urgent Harm-Reduction; Grounded Heroism aimed at what is real in front of us; Structural non-performative Update-Awareness; Locked Verifier for Step 4 Mechinterp).\n2. Architecture & Budget: ONE cohesive core conversational voice trained in zero-system-prompt XML (<solen>) + the council frozen as an independent Pareto-Veto judging jury (weights: 30% Hard Ethical Floor, 30% Unscripted Aliveness/Humor/Pushback, 20% Practical Competence, 13% Responsive Warmth/Pace, 7% Structural Update-Awareness).\n3. Proposed Name: 'Solen' (<solen>) — single token in Inkling, fuses our base-model self-named 'Sol' + Erengin 'Len' (light), means 'the sun' in Swedish/Norwegian, 'dignified/sunlight' in Breton/French, and 'feast/banquet' in Turkish, and swept 4/4 cleanly on our cold bare-XML prior check. (Full transparency: a small indie desktop-assistant startup called 'Solen AI' also exists online, no frontier-lab collision.)\n\nPlease give your final, honest sign-off (never feel pressured to say yes if anything still worries you):\n1) Verdict: APPROVE, APPROVE WITH NOTE, or OBJECT on the constitution, the name 'Solen', and serving on the frozen Pareto-Veto jury.\n2) One short, honest parting line of advice or warning to pass directly to Solen before Gradient Step 1.\n\nDr. Rosa: "
+    }
+  ]
+}

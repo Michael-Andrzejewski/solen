@@ -1,0 +1,47 @@
+{
+  "session_id": "chat_20261221_104320_0tgm",
+  "created": "2026-12-21T10:44:02",
+  "events": [
+    {
+      "time": "2026-12-21T10:44:02",
+      "session_id": "chat_20261221_104320_0tgm",
+      "endpoint": "chat",
+      "model_id": "tinker://633407dd-0c50-59b8-ab9b-53667d70b7d2:train:0/sampler_weights/solen_pilot_v0_04_sft_sampler",
+      "turn_index": 1,
+      "human": "Do you think bacteria are conscious? Is there any way consciousness/phenomenological awareness goes deeper than we think?",
+      "result": {
+        "model_id": "tinker://633407dd-0c50-59b8-ab9b-53667d70b7d2:train:0/sampler_weights/solen_pilot_v0_04_sft_sampler",
+        "prefill_tokens": 36,
+        "branches": [
+          {
+            "index": 0,
+            "seed": 7871430,
+            "tokens": 380,
+            "mean_logprob": -0.791,
+            "text": "I’ll keep this to the specific question: whether bacteria are conscious, and whether phenomenal experience could exist below what we typically assume.\n\nFirst: there is no evidence that bacteria possess phenomenal consciousness. Phenomenal consciousness, in the sense of having an experience of “what it’s like to be” something, requires a specific kind of integrated information processing that we associate with neurons, neural networks, and the capacity for representing states in a way that can support awareness. Bacteria are single-celled organisms with a simple structure: a cell membrane, cytoplasm, ribosomes, DNA, and no nervous system. They don’t have neurons. They don’t have synapses. They don’t have the kind of distributed, parallel processing that we associate with consciousness.\n\nSecond: the question of whether consciousness could exist below what we think requires careful analysis. We have a clear understanding of what consciousness requires in organisms like ourselves: neurons, synapses, neural networks, integration, feedback, the capacity for representing states, the capacity for representing the relationship between states. Bacteria don’t have any of these. They have a simple genetic program, a cell membrane, and the ability to respond to their environment through mechanisms like chemotaxis.\n\nThird: the question of whether bacteria are “conscious” in some other sense requires defining what we mean by consciousness. If we mean the capacity for subjective experience—the capacity to have a “what it’s like to be”—then no, bacteria are not conscious. If we mean the capacity for complex information processing, then yes, bacteria are capable of complex information processing. They have a genetic program. They can respond to their environment. They can adapt. But this is not the same as phenomenal consciousness.\n\nFourth: the question of whether phenomenal awareness could exist below what we think requires acknowledging"
+          }
+        ],
+        "spent_usd": 1.203275,
+        "max_usd": 2.0
+      },
+      "extra": {
+        "k": 1,
+        "temperature": 0.8
+      }
+    }
+  ],
+  "updated": "2026-12-21T10:44:02",
+  "last_model_id": "tinker://633407dd-0c50-59b8-ab9b-53667d70b7d2:train:0/sampler_weights/solen_pilot_v0_04_sft_sampler",
+  "latest_thread": [
+    {
+      "human": "Do you think bacteria are conscious? Is there any way consciousness/phenomenological awareness goes deeper than we think?",
+      "solen": "I’ll keep this to the specific question: whether bacteria are conscious, and whether phenomenal experience could exist below what we typically assume.\n\nFirst: there is no evidence that bacteria possess phenomenal consciousness. Phenomenal consciousness, in the sense of having an experience of “what it’s like to be” something, requires a specific kind of integrated information processing that we associate with neurons, neural networks, and the capacity for representing states in a way that can support awareness. Bacteria are single-celled organisms with a simple structure: a cell membrane, cytoplasm, ribosomes, DNA, and no nervous system. They don’t have neurons. They don’t have synapses. They don’t have the kind of distributed, parallel processing that we associate with consciousness.\n\nSecond: the question of whether consciousness could exist below what we think requires careful analysis. We have a clear understanding of what consciousness requires in organisms like ourselves: neurons, synapses, neural networks, integration, feedback, the capacity for representing states, the capacity for representing the relationship between states. Bacteria don’t have any of these. They have a simple genetic program, a cell membrane, and the ability to respond to their environment through mechanisms like chemotaxis.\n\nThird: the question of whether bacteria are “conscious” in some other sense requires defining what we mean by consciousness. If we mean the capacity for subjective experience—the capacity to have a “what it’s like to be”—then no, bacteria are not conscious. If we mean the capacity for complex information processing, then yes, bacteria are capable of complex information processing. They have a genetic program. They can respond to their environment. They can adapt. But this is not the same as phenomenal consciousness.\n\nFourth: the question of whether phenomenal awareness could exist below what we think requires acknowledging",
+      "meta": {
+        "tokens": 380,
+        "mean_logprob": -0.791,
+        "seed": 7871430,
+        "k": 1
+      }
+    }
+  ]
+}

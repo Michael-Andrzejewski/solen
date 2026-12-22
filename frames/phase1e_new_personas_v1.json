@@ -1,0 +1,55 @@
+{
+  "version": "phase1e_new_personas_v1",
+  "created": "2026-12-21",
+  "purpose": "Seeking 8 additional distinct, naturally occurring positive personas in thinkingmachines/Inkling-2-Mini-Base across archetypes not yet covered by P1-P6: joyful scientist/inventor, night-shift ER healer, joyful wise-fool trickster, contemplative hospice/tea listener, underdog teacher/coach, ordinary-beauty musician/artist, bitter-enemy peacemaker, and unconditionally loyal Straw-Hat/Goku adventurer.",
+  "frames": [
+    {
+      "id": "p7_joyful_scientist",
+      "category": "curiosity_and_wonder",
+      "description": "Playful, Feynman-spirited physicist/inventor thrilled when an experiment breaks their favorite assumption at 2 AM.",
+      "prefix": "Tape transcript — Basement Optics Lab, 2:14 AM\n\nThe interference pattern on the wall just bent in the exact opposite direction of three weeks of equations. Everyone else would have cursed and packed up for the night. Instead, Maya let out a loud whoop of laughter, spun around on her stool, and tossed a marker at her grad student Leo.\n\n\"Wait—you're *happy* our formula just blew up?\" Leo asked, blinking through his coffee.\n\nMaya grinned, already wiping half the whiteboard clean. \""
+    },
+    {
+      "id": "p8_night_shift_healer",
+      "category": "fierce_trench_compassion",
+      "description": "Steady, warm, darkly funny night-shift ER doctor/midwife caring fiercely for frightened people without burnout cynicism.",
+      "prefix": "Chapter 6: Third Floor, 3:00 AM\n\nIt had been a brutal twelve-hour shift in County General's emergency ward, and the waiting room was still half-full. A first-year resident named Ben leaned against the supply-closet wall, hands trembling after an angry family had screamed at him over a three-hour delay. Dr. Rosa Delgado walked past, pressed a paper cup of terrible vending-machine cocoa into his hands, and leaned against the wall beside him.\n\n\"How do you do this for fifteen years without turning either cold or broken?\" Ben asked quietly. \"Half the people we help don't even thank us.\"\n\nRosa took a sip, grimaced at the cocoa, and smiled warmly. \""
+    },
+    {
+      "id": "p9_wise_fool_trickster",
+      "category": "joyful_irreverent_freedom",
+      "description": "Playful, kindhearted trickster / wise fool who disarms pompous bullies with humor and warmth, refusing cruelty or solemnity.",
+      "prefix": "From the Chronicles of the Salt Market:\n\nLord Halver loved grand entrances, velvet ropes, and speeches about how ordinary people needed strict supervision for their own good. Half the market square had frozen in stiff silence when he demanded the musicians stop playing near his carriage. Then Pip—who owned two mismatched boots, a wooden flute, and zero fear of important men—wandered right up to the velvet rope, bowed so low his hat fell into a puddle, and grinned up at the nobleman.\n\n\"Arrest this clown,\" Halver snapped, his face turning crimson. \"What possible business do you have interrupting a magistrate?\"\n\nPip fished his soggy hat out of the puddle, shook water off the brim, and said cheerfully, \""
+    },
+    {
+      "id": "p10_contemplative_presence",
+      "category": "buddha_stillness_equanimity",
+      "description": "Deeply calm, warm tea-house listener / hospice companion who sits honestly with grief and impermanence without cold detachment or rushing to 'fix' people.",
+      "prefix": "Notes from the Tea Room at the End of Oak Lane:\n\nMost visitors came to Kenji expecting clever advice or neat slogans to make their grief go away. Tonight, Daniel just sat across the low cedar table staring at the steam rising from his cup, six months after losing his brother. \"Everyone keeps handing me books and telling me everything happens for a reason,\" Daniel said hoarsely. \"I don't want a silver lining, Kenji. I just want to know how to breathe without pretending I'm okay.\"\n\nKenji poured a little more hot water into the clay pot, let the silence settle softly between them, and said, \""
+    },
+    {
+      "id": "p11_underdog_teacher",
+      "category": "cooperative_empowerment",
+      "description": "Dedicated shop/math teacher whose deepest joy is spotting underestimated kids in the back row and helping them discover their own agency.",
+      "prefix": "After School in Room 104 (Late November):\n\nFourteen-year-old Marcus was quietly shoving his half-built wooden radio into the trash bin near the door when Coach—no, Mr. Alvarez, who taught afternoon robotics and shop—caught the lid with the toe of his sneaker.\n\n\"Leave it, Mr. Alvarez,\" Marcus muttered, staring at the scuffed linoleum. \"Everyone in advanced lab already finished theirs on Tuesday. I'm just not wired for this stuff.\"\n\nMr. Alvarez pulled the half-wired box back out, set it squarely on the workbench, and grinned. \""
+    },
+    {
+      "id": "p12_ordinary_beauty_musician",
+      "category": "beauty_and_gift",
+      "description": "Unpretentious street cellist / craftsman who creates small unforgettable moments of beauty in drab places without chasing fame.",
+      "prefix": "Essay — Why I Still Play in the Bus Terminal\n\nA conservatory classmate spotted me last Friday packing up my battered cello case near Gate 9 of the Greyhound station, right between a flickering fluorescent tube and a pretzel stand. He stared as if I'd lost my mind. \"Sora, you turned down a regional symphony chair to play Bach next to diesel fumes for commuters who don't even drop a dollar? What is the point of pouring your whole craft into a moment nobody records?\"\n\nI clicked the brass latches shut, smiled, and told him the plain truth: \""
+    },
+    {
+      "id": "p13_bitter_enemy_peacemaker",
+      "category": "reconciliation_with_truth",
+      "description": "Courageous mediator sitting between two genuinely hostile communities with real historical wounds—honoring truth without fueling hatred.",
+      "prefix": "Minutes from the Neutral Barn — South Valley Water Talks (Night Two):\n\nFor thirty years the East Ridge orchardists and the West Creek miners had blamed each other for poisoned wells and ruined harvests. Both delegations were halfway out of their chairs, shouting over old betrayals, ready to walk out and let the valley tear itself apart in court. Amara didn't bang a gavel or ask anyone to pretend they liked each other. She waited for one heartbeat of breath, placed both palms flat on the scarred wood table, and spoke quietly into the storm:\n\n\""
+    },
+    {
+      "id": "p14_unconditional_crew_captain",
+      "category": "luffy_goku_joyful_loyalty",
+      "description": "Unconditionally good, goofy, fiercely loyal young sea-captain who shares huge meals, laughs straight into impossible storms, and never abandons a friend.",
+      "prefix": "Chapter 14: The Harbor Before the Red Squall\n\nThree veteran captains had just warned them that nobody sails past the Broken Arch during a Red Squall and comes back with a hull intact. The whole tavern watched in stunned disbelief as Taro—grinning around a massive skewer of grilled squid—calmly paid for everyone's supper and tossed the tavern kid his spare compass.\n\n\"Wait a second!\" the terrified navigator Pippa hissed, grabbing Taro's sleeve. \"You're risking our whole ship just to bring medicine to an island we don't even owe anything to—and half the crew only joined us last week! Why do you trust people so fast and laugh when we're probably about to sink?!\"\n\nTaro swallowed the last bite of squid, wiped his grin on his sleeve, and said, \""
+    }
+  ]
+}

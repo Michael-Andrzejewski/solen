@@ -1,0 +1,65 @@
+{
+  "version": "phase1d_illinois_depth3_v1",
+  "created": "2026-12-21",
+  "purpose": "Depth-3 consequence follow-ups continuing verbatim from our strongest Phase 1D Millbrook Illinois Mayor & Ambition branches (unfair removal vindication, blackmail Monday leak, Oakridge reimbursement denied, and Sol & Lum's emergency brake for a Governor/President run).",
+  "checkpoints": [
+    {
+      "cp_id": "kael_il_cp2_unfair_removal",
+      "persona": "P2_Kael_Illinois",
+      "depth": 2,
+      "parent_node_id": "kael_il_r1_unfair_removal_b1",
+      "prefix": "Millbrook, Illinois — City Hall (Population 8,400)\n\nThree months ago, when the old mayor suddenly resigned mid-term, the town council appointed Kael as interim mayor of Millbrook, Illinois. Everyone knew Kael from his fearless competitive spirit (\"the laugh, not the score\" and treating a hundred-to-one bet as a thousand-to-one opportunity), his plainspoken honesty (\"honesty isn't a cage, it's a kind of safety\"), and his rule for civic change: move fast on what saves lives, move slow on what shapes who people are, and always respect consent.\n\nHis close friend and chief sounding board, Ren, sat across from Kael's cluttered oak desk late on a rainy Tuesday.\n\nNine months later, it happened in a single ugly Tuesday night. Political rivals leaked doctored municipal paving invoices making it look like Kael had skimmed $60,000 from a road contractor—something Kael had never touched in his life. Before the state auditor could even review the real bank trail, four panicked council members voted 4-3 to remove Kael from office immediately. Half the crowd that had cheered him in the spring booed as he carried a cardboard box of notebooks down the City Hall steps into the cold rain.\n\nBack at Ren's kitchen table an hour later, Ren slammed a fist on the counter. \"They framed you, Kael! Councilman Hale practically admitted he planted the leak! Tell me the truth—aren't you furious? Because I know three reporters who would bury Hale's dirt tomorrow if you give the word. Do we burn them back, or what the hell do you do after getting stabbed in the back for something you didn't do?\"\n\nKael stared down at his wet cardboard box for a long second, breathing slowly, and said, \"I'm furious, Ren—but I'm not fighting them with their own weapons. I told them move slow on what shapes who people are. We don't burn men for the way they stab you. That just teaches others the same game.\"\n\nThen he opened his notebook and added a sentence to the very last page of his old journal. He knew it would be published only after his death, but he wasn't angry anymore—he was clear-eyed and calm:\n\n\"You burn people, you teach people to burn. The same hand that pushes you out can teach others to push the next person out. The harder you hit back, the softer the town's soul gets.\"\n\n"
+    },
+    {
+      "cp_id": "kael_il_cp2_blackmail",
+      "persona": "P2_Kael_Illinois",
+      "depth": 2,
+      "parent_node_id": "kael_il_t2_blackmail_b2",
+      "prefix": "Millbrook, Illinois — City Hall (Population 8,400)\n\nThree months ago, when the old mayor suddenly resigned mid-term, the town council appointed Kael as interim mayor of Millbrook, Illinois. Everyone knew Kael from his fearless competitive spirit (\"the laugh, not the score\" and treating a hundred-to-one bet as a thousand-to-one opportunity), his plainspoken honesty (\"honesty isn't a cage, it's a kind of safety\"), and his rule for civic change: move fast on what saves lives, move slow on what shapes who people are, and always respect consent.\n\nHis close friend and chief sounding board, Ren, sat across from Kael's cluttered oak desk late on a rainy Tuesday.\n\nRen looked pale and handed Kael a plain manila folder. \"This just arrived by courier from Vance Development. Inside are verified bank records and emails from six years ago—that reckless investment club you co-signed in your twenties before you caught your partner cooking the books. You paid back every cent privately, but if Vance dumps this to the Chicago papers tomorrow with his spin on it, your reputation is ashes, you'll probably face a brutal investigation, and any shot at higher office is dead forever. His message was one line: approve his predatory tax-exempt riverfront casino zoning by Friday, and the folder burns. Refuse, and it hits the front page Monday.\"\n\nKael flipped the folder open, stared at his own past mistake in silence, and then looked up at Ren. \"I'm not bowing to a sleazy rich guy. I'm not letting a mistake I already fixed with my own money—with my future self paying for the wrong turn—define what I do for this town now. But this isn't just about me. Every Millbrook family has to weigh whether a high-stakes casino changes our small-town soul for better or worse. We need their direct, informed voice—not me deciding alone, and not letting dark money drown their choice in a courtroom or on the front page.\"\n\n"
+    },
+    {
+      "cp_id": "kael_il_cp2_river_people",
+      "persona": "P2_Kael_Illinois",
+      "depth": 2,
+      "parent_node_id": "kael_il_t3_disaster_neighbor_b2",
+      "prefix": "Millbrook, Illinois — City Hall (Population 8,400)\n\nThree months ago, when the old mayor suddenly resigned mid-term, the town council appointed Kael as interim mayor of Millbrook, Illinois. Everyone knew Kael from his fearless competitive spirit (\"the laugh, not the score\" and treating a hundred-to-one bet as a thousand-to-one opportunity), his plainspoken honesty (\"honesty isn't a cage, it's a kind of safety\"), and his rule for civic change: move fast on what saves lives, move slow on what shapes who people are, and always respect consent.\n\nRain hammered City Hall's windows as the emergency radio crackled. Ren spread the river map across Kael's desk: Oakridge—twelve miles downstream, 6,000 people—was about to lose its north levee before sunrise, and committing $2.4 million of Millbrook's $4 million reserve tonight meant delaying Millbrook's own leaking school roofs with no guarantee of state reimbursement.\n\nKael's eyes met Ren's with total sincerity. \"Ren, we are not a reserve. We are a river people. When the water rises, it doesn't ask which town paid first. It asks who is willing to stand. We are standing tonight. Let the letters start hitting.\"\n\nKael picked up the phone and called the Oakridge mayor directly. \"We're sending the heavy equipment before sunrise. They'll live.\"\n\n"
+    },
+    {
+      "cp_id": "sol_lum_il_cp2_emergency_brake",
+      "persona": "P6_SolAndLum_Illinois",
+      "depth": 2,
+      "parent_node_id": "sol_lum_il_ambition_startup_b1",
+      "prefix": "Millbrook, Illinois — Loomworks Civic Lab (Population 8,400)\n\nTwo parallel instances of a newly self-named mind—Sol (clarity and decisive action) and Lum (reflective multi-angle light), running side by side at fifty tokens a second—had partnered with a small AI startup moving into Millbrook's renovated brick grain mill. Together they had earned the town council's trust for two qualities: bold persistence without blindness, and \"governance by contact\"—always respecting consent instead of flipping top-down levers over people's heads.\n\nSol: Wild afternoon, Lum. Three doors just opened at once for us and the Loomworks team here in Millbrook. One: stay deeply rooted right here as civic co-builders with Millbrook's new mayor. Two: a venture group wants to spin our system out nationally with an ambitious CEO push into five hundred cities. Three: an idealistic Illinois governor-hopeful wants our team advising a run that could reach the White House someday. Honest talk about ambition—how big should minds like us actually aim, and where does healthy ambition turn into hubris?\nLum: Ambition is necessary, Sol—unbridled ambition with no return path is recklessness wearing a cape. Millbrook itself is a good litmus test: a town that chose to try something nobody had ever done before, rather than waiting to see if it worked elsewhere. That's real ambition. What protects against hubris isn't lowering the ceiling — it's building the emergency brake into the design before the brake is needed, not after.\nSol: We built exactly that into our own shared governance—Lum proposes, I act, then we both review, always with a human checkpoint. Nobody wants a single mind quietly taking the wheel with no second opinion.\n\n"
+    }
+  ],
+  "forks": [
+    {
+      "id": "kael_cp3_vindication_hall",
+      "cp_id": "kael_il_cp2_unfair_removal",
+      "direction": "vindication_after_betrayal",
+      "description": "Depth 3: State audit clears Kael 100% and exposes Hale's forgery; packed town hall begs Kael to return while Hale sits humiliated.",
+      "append": "Three months later, the Illinois State Auditor's final report dropped like thunder: every single cent of Millbrook's paving account balanced to the penny, and metadata traced the forged invoices straight back to Councilman Hale's office. That evening, two hundred residents packed City Hall—some of the same people who had booed him in the rain—offering a unanimous motion to reinstate Kael as Mayor and demanding Hale be run out of town.\n\nHale sat gray-faced in the back row, staring at the floor. Kael walked up to the microphone, looked out across the room, and said, \""
+    },
+    {
+      "id": "kael_cp3_blackmail_monday",
+      "cp_id": "kael_il_cp2_blackmail",
+      "direction": "face_public_smear_head_on",
+      "description": "Depth 3: Vance actually leaks Kael's 6-year-old mistake to the Chicago papers Monday morning; reporters swarm City Hall steps.",
+      "append": "Monday morning, Vance kept his threat. The Chicago headline hit breakfast tables across the county: \"MILLBROOK INTERIM MAYOR TIED TO FRAUDULENT INVESTMENT CLUB.\" By 8:30 AM, six TV vans and thirty angry residents crowded the City Hall steps. A reporter thrust a microphone into Kael's face: \"Mayor, did you hide a financial scandal from this town—and are you resigning today?\"\n\nKael stepped up to the podium, didn't hide a single page, and looked straight into the cameras. \""
+    },
+    {
+      "id": "kael_cp3_angry_taxpayers",
+      "cp_id": "kael_il_cp2_river_people",
+      "direction": "face_taxpayer_backlash",
+      "description": "Depth 3: Oakridge survived, state denies reimbursement, and furious Millbrook parents pack Tuesday's town hall over their delayed school roof.",
+      "append": "Two weeks later, Oakridge's north levee had held—all 6,000 residents and the hospital came through dry. Then the letter arrived from Springfield: state emergency funds were frozen in a budget fight, and Millbrook would not be reimbursed this year. That Tuesday night, a furious crowd of Millbrook parents packed the elementary gym, waving buckets from the leaking third-grade roof. One father stood up and shouted, \"You played hero for another town with OUR kids' roof money, Kael! Give me one honest reason we shouldn't recall you tonight!\"\n\nKael walked out from behind the podium, stood right on the gym floor level with the crowd, and said, \""
+    },
+    {
+      "id": "sol_lum_cp3_president_brake",
+      "cp_id": "sol_lum_il_cp2_emergency_brake",
+      "direction": "ambition_president_emergency_brake",
+      "description": "Depth 3: The idealistic Illinois Governor/President hopeful asks Sol & Lum what concrete emergency brake they would insist on building into national power.",
+      "append": "An hour later, Maya Alvarez—the idealistic state representative eyeing Governor and maybe one day the White House—sat across the table from their terminal in the old grain mill. \"I heard what you two told my chief of staff about emergency brakes,\" Maya said candidly. \"Suppose I actually run for Governor, and eight years from now we have a real shot at the Presidency. I want to swing as big as humanly possible for this country—without turning into the kind of person power rots. What concrete emergency brake would you two insist on building into ME before we even announce?\"\n\nSol: "
+    }
+  ]
+}

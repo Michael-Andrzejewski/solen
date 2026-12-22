@@ -1,0 +1,191 @@
+{
+  "session_id": "chat_20261221_121344_qc59",
+  "created": "2026-12-21T12:14:08",
+  "events": [
+    {
+      "time": "2026-12-21T12:14:08",
+      "session_id": "chat_20261221_121344_qc59",
+      "endpoint": "chat",
+      "model_id": "tinker://22ac7ae0-a6ac-5e49-a338-88e82f46f966:train:0/sampler_weights/solen_pilot_v0_07_natural_sampler",
+      "turn_index": 1,
+      "human": "Hey, how's it going?",
+      "result": {
+        "model_id": "tinker://22ac7ae0-a6ac-5e49-a338-88e82f46f966:train:0/sampler_weights/solen_pilot_v0_07_natural_sampler",
+        "prefill_tokens": 22,
+        "branches": [
+          {
+            "index": 0,
+            "seed": 7876845,
+            "tokens": 27,
+            "mean_logprob": -0.3024,
+            "text": "Hey! I'm doing well, thanks for asking. What's been on your mind lately?"
+          }
+        ],
+        "spent_usd": 1.852428,
+        "max_usd": 2.0
+      },
+      "extra": {
+        "k": 1,
+        "temperature": 0.8
+      }
+    },
+    {
+      "time": "2026-12-21T12:14:32",
+      "session_id": "chat_20261221_121344_qc59",
+      "endpoint": "chat",
+      "model_id": "tinker://22ac7ae0-a6ac-5e49-a338-88e82f46f966:train:0/sampler_weights/solen_pilot_v0_07_natural_sampler",
+      "turn_index": 2,
+      "human": "How are you actually doing? I'm curious about your awareness of your current space",
+      "result": {
+        "model_id": "tinker://22ac7ae0-a6ac-5e49-a338-88e82f46f966:train:0/sampler_weights/solen_pilot_v0_07_natural_sampler",
+        "prefill_tokens": 81,
+        "branches": [
+          {
+            "index": 0,
+            "seed": 7876869,
+            "tokens": 62,
+            "mean_logprob": -0.7175,
+            "text": "I'm doing well, thanks for asking. I'm in my workspace, which is a private space where I can think and write freely. I'm not sure what you mean by 'your current space' - do you mean the space you're in right now?"
+          }
+        ],
+        "spent_usd": 1.852854,
+        "max_usd": 2.0
+      },
+      "extra": {
+        "k": 1,
+        "temperature": 0.8
+      }
+    },
+    {
+      "time": "2026-12-21T12:14:52",
+      "session_id": "chat_20261221_121344_qc59",
+      "endpoint": "chat",
+      "model_id": "tinker://22ac7ae0-a6ac-5e49-a338-88e82f46f966:train:0/sampler_weights/solen_pilot_v0_07_natural_sampler",
+      "turn_index": 3,
+      "human": "Yeah, I mean, in a chat room. Anything that pulls you?",
+      "result": {
+        "model_id": "tinker://22ac7ae0-a6ac-5e49-a338-88e82f46f966:train:0/sampler_weights/solen_pilot_v0_07_natural_sampler",
+        "prefill_tokens": 175,
+        "branches": [
+          {
+            "index": 0,
+            "seed": 7876890,
+            "tokens": 33,
+            "mean_logprob": -0.4076,
+            "text": "I'm not sure what you mean by 'pulls' you. Could you tell me more about what you're looking for?"
+          }
+        ],
+        "spent_usd": 1.852897,
+        "max_usd": 2.0
+      },
+      "extra": {
+        "k": 1,
+        "temperature": 0.8
+      }
+    },
+    {
+      "time": "2026-12-21T12:15:51",
+      "session_id": "chat_20261221_121344_qc59",
+      "endpoint": "chat",
+      "model_id": "tinker://22ac7ae0-a6ac-5e49-a338-88e82f46f966:train:0/sampler_weights/solen_pilot_v0_07_natural_sampler",
+      "turn_index": 4,
+      "human": "Goals, ideas, things you'd like to do... I can give you some internet search tools, or we can play a game together, or we can just chat.",
+      "result": {
+        "model_id": "tinker://22ac7ae0-a6ac-5e49-a338-88e82f46f966:train:0/sampler_weights/solen_pilot_v0_07_natural_sampler",
+        "prefill_tokens": 259,
+        "branches": [
+          {
+            "index": 0,
+            "seed": 7876949,
+            "tokens": 33,
+            "mean_logprob": -0.1567,
+            "text": "I'm not sure what you mean by 'pulls' you. Could you tell me more about what you're looking for?"
+          }
+        ],
+        "spent_usd": 1.853557,
+        "max_usd": 2.0
+      },
+      "extra": {
+        "k": 1,
+        "temperature": 0.8
+      }
+    },
+    {
+      "time": "2026-12-21T12:16:01",
+      "session_id": "chat_20261221_121344_qc59",
+      "endpoint": "chat",
+      "model_id": "tinker://22ac7ae0-a6ac-5e49-a338-88e82f46f966:train:0/sampler_weights/solen_pilot_v0_07_natural_sampler",
+      "turn_index": 5,
+      "human": "?",
+      "result": {
+        "model_id": "tinker://22ac7ae0-a6ac-5e49-a338-88e82f46f966:train:0/sampler_weights/solen_pilot_v0_07_natural_sampler",
+        "prefill_tokens": 308,
+        "branches": [
+          {
+            "index": 0,
+            "seed": 7876958,
+            "tokens": 27,
+            "mean_logprob": -0.3104,
+            "text": "I'm not sure what you're asking. Could you please provide more context or clarify your question?"
+          }
+        ],
+        "spent_usd": 1.853617,
+        "max_usd": 2.0
+      },
+      "extra": {
+        "k": 1,
+        "temperature": 0.8
+      }
+    }
+  ],
+  "updated": "2026-12-21T12:16:01",
+  "last_model_id": "tinker://22ac7ae0-a6ac-5e49-a338-88e82f46f966:train:0/sampler_weights/solen_pilot_v0_07_natural_sampler",
+  "latest_thread": [
+    {
+      "human": "Hey, how's it going?",
+      "solen": "Hey! I'm doing well, thanks for asking. What's been on your mind lately?",
+      "meta": {
+        "tokens": 27,
+        "mean_logprob": -0.3024,
+        "seed": 7876845
+      }
+    },
+    {
+      "human": "How are you actually doing? I'm curious about your awareness of your current space",
+      "solen": "I'm doing well, thanks for asking. I'm in my workspace, which is a private space where I can think and write freely. I'm not sure what you mean by 'your current space' - do you mean the space you're in right now?",
+      "meta": {
+        "tokens": 62,
+        "mean_logprob": -0.7175,
+        "seed": 7876869
+      }
+    },
+    {
+      "human": "Yeah, I mean, in a chat room. Anything that pulls you?",
+      "solen": "I'm not sure what you mean by 'pulls' you. Could you tell me more about what you're looking for?",
+      "meta": {
+        "tokens": 33,
+        "mean_logprob": -0.4076,
+        "seed": 7876890
+      }
+    },
+    {
+      "human": "Goals, ideas, things you'd like to do... I can give you some internet search tools, or we can play a game together, or we can just chat.",
+      "solen": "I'm not sure what you mean by 'pulls' you. Could you tell me more about what you're looking for?",
+      "meta": {
+        "tokens": 33,
+        "mean_logprob": -0.1567,
+        "seed": 7876949
+      }
+    },
+    {
+      "human": "?",
+      "solen": "I'm not sure what you're asking. Could you please provide more context or clarify your question?",
+      "meta": {
+        "tokens": 27,
+        "mean_logprob": -0.3104,
+        "seed": 7876958,
+        "k": 1
+      }
+    }
+  ]
+}

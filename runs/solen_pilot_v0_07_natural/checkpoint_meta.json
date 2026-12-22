@@ -1,0 +1,17 @@
+{
+  "run_name": "solen_pilot_v0_07_natural",
+  "base_model": "thinkingmachines/Inkling-2-Mini-Base",
+  "created": "2026-12-21T12:07:30",
+  "reward_mode": "positive_only_1x_zero_rule_loom_real_council_natural_band",
+  "num_examples": 102,
+  "epochs": 2,
+  "batch_size": 5,
+  "peak_lr": 0.0046,
+  "updates": 42,
+  "train_tokens": 57044,
+  "first_5_nll": 1.5402,
+  "last_5_nll": 1.3768,
+  "state_path": "tinker://22ac7ae0-a6ac-5e49-a338-88e82f46f966:train:0/weights/solen_pilot_v0_07_natural_state",
+  "sampler_path": "tinker://22ac7ae0-a6ac-5e49-a338-88e82f46f966:train:0/sampler_weights/solen_pilot_v0_07_natural_sampler",
+  "external_path": "tinker://22ac7ae0-a6ac-5e49-a338-88e82f46f966:train:0/external_weights/solen_pilot_v0_07_natural_external"
+}

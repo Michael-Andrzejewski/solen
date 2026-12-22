@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loom Web Explorer — Inkling-2-Mini-Base</title>
+  <style>
+    :root {
+      --bg: #0e1015;
+      --surface: #151821;
+      --surface-2: #1c202c;
+      --border: #272c3a;
+      --text: #e6e8ee;
+      --muted: #939aab;
+      --accent: #60a5fa;
+      --added: #f87171;
+      --model: #4ade80;
+      --split: #fbbf24;
+      --edge: #3a4256;
+      --edge-bridge: #a78bfa;
+      --edge-hi: #60a5fa;
+    }
+    html.light {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --surface-2: #f3f4f6;
+      --border: #e2e5ec;
+      --text: #14171f;
+      --muted: #5a6275;
+      --accent: #2563eb;
+      --added: #c81e1e;
+      --model: #15803d;
+      --split: #b45309;
+      --edge: #cbd2e1;
+      --edge-bridge: #7c3aed;
+      --edge-hi: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 14px;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    body.resizing {
+      cursor: col-resize !important;
+      user-select: none !important;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 9px 14px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+      flex-shrink: 0;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .brand .sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+    .legend {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-size: 12px;
+      margin-right: 4px;
+    }
+    .dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 2px;
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+    .btn, select, input[type="search"] {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 5px 9px;
+      font-size: 12px;
+      font-family: inherit;
+    }
+    .btn { cursor: pointer; }
+    .btn:hover { border-color: var(--accent); }
+    .btn.active {
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    input[type="search"] { width: 175px; }
+
+    /* Flex layout with draggable resize handles */
+    .layout {
+      display: flex;
+      flex: 1;
+      min-height: 0;
+      width: 100%;
+      overflow: hidden;
+    }
+    aside {
+      width: 225px;
+      min-width: 140px;
+      max-width: 420px;
+      flex-shrink: 0;
+      background: var(--surface);
+      overflow-y: auto;
+      padding: 10px 8px;
+    }
+    .resizer {
+      width: 5px;
+      flex-shrink: 0;
+      background: var(--border);
+      cursor: col-resize;
+      transition: background 0.12s;
+      position: relative;
+      z-index: 10;
+    }
+    .resizer:hover, .resizer.active {
+      background: var(--accent);
+    }
+    .center {
+      flex: 1;
+      min-width: 240px;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      background: var(--bg);
+    }
+    .reader {
+      width: 500px;
+      min-width: 260px;
+      max-width: 75vw;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      background: var(--surface);
+    }
+    @media (max-width: 820px) {
+      .layout { flex-direction: column; overflow-y: auto; }
+      body { height: auto; overflow: auto; }
+      aside, .reader { width: 100% !important; max-width: none; }
+      .resizer { display: none; }
+    }
+
+    .side-title {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+      padding: 4px 8px 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .persona-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 7px 10px;
+      border-radius: 6px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 13px;
+      text-align: left;
+      margin-bottom: 2px;
+    }
+    .persona-btn:hover { background: var(--surface-2); color: var(--text); }
+    .persona-btn.active {
+      background: var(--surface-2);
+      color: var(--text);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .persona-btn .cnt {
+      font-size: 11px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .center-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 12px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+      flex-shrink: 0;
+      flex-wrap: wrap;
+    }
+    .center-content {
+      flex: 1;
+      min-height: 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Interactive Loom Web Canvas (wheel zoom + drag pan) */
+    #web-viewport {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      position: relative;
+      cursor: grab;
+      background: var(--bg);
+    }
+    #web-viewport.panning { cursor: grabbing; }
+    #web-stage {
+      position: absolute;
+      top: 0;
+      left: 0;
+      transform-origin: 0 0;
+      will-change: transform;
+    }
+    .node-card { cursor: pointer; }
+    .node-title { fill: var(--text); font-size: 12px; font-weight: 600; }
+    .node-sub { fill: var(--muted); font-size: 11px; }
+    .node-snip-model { fill: var(--model); font-size: 11px; }
+    .zoom-readout {
+      font-size: 11px;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      min-width: 38px;
+      text-align: center;
+    }
+
+    /* Snippet feed */
+    .snippet-scroll {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .snippet-list {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .snip-item {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 8px;
+      padding: 11px 14px;
+      cursor: pointer;
+    }
+    .snip-item:hover { border-color: var(--accent); }
+    .snip-item.selected { border-color: var(--accent); background: var(--surface-2); }
+    .snip-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
+    }
+    .snip-id { font-weight: 600; font-size: 13px; }
+    .snip-meta {
+      font-size: 11px;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .snip-preview {
+      font-size: 13px;
+      line-height: 1.45;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .snip-actions {
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Right full-context reader */
+    .reader-head {
+      padding: 12px 15px;
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .reader-title {
+      font-size: 14px;
+      font-weight: 600;
+      margin: 0 0 4px 0;
+      word-break: break-word;
+    }
+    .reader-desc {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 0 0 8px 0;
+      line-height: 1.4;
+    }
+    .siblings {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 7px;
+    }
+    .breadcrumbs {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-bottom: 8px;
+      font-size: 11px;
+    }
+    .crumb {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 4px;
+      padding: 2px 6px;
+      cursor: pointer;
+      font-size: 11px;
+    }
+    .crumb:hover { border-color: var(--accent); color: var(--accent); }
+    .crumb-sep { color: var(--muted); }
+
+    .reader-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 15px 16px 28px;
+      line-height: 1.62;
+      font-size: 13.5px;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .t-added { color: var(--added); }
+    .t-model { color: var(--model); }
+
+    /* Inline split markers & pruned-tail drawers */
+    .split-marker {
+      display: block;
+      margin: 10px 0;
+      padding: 6px 10px;
+      border-left: 3px solid var(--split);
+      background: var(--surface-2);
+      border-radius: 0 6px 6px 0;
+      font-size: 12px;
+      color: var(--muted);
+      white-space: normal;
+    }
+    .split-marker strong { color: var(--split); font-weight: 600; }
+    .split-toggle {
+      margin-left: 8px;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 4px;
+      padding: 2px 7px;
+      font-size: 11px;
+      cursor: pointer;
+    }
+    .split-toggle:hover { border-color: var(--accent); color: var(--accent); }
+    .pruned-box {
+      margin-top: 7px;
+      padding-top: 7px;
+      border-top: 1px dashed var(--border);
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--model);
+      opacity: 0.72;
+      white-space: pre-wrap;
+    }
+    .gen-marker {
+      display: block;
+      margin: 12px 0 6px 0;
+      padding: 4px 9px;
+      border-left: 3px solid var(--model);
+      background: var(--surface-2);
+      border-radius: 0 5px 5px 0;
+      font-size: 11.5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: var(--muted);
+      white-space: normal;
+    }
+    .bridge-banner {
+      margin-bottom: 14px;
+      padding: 8px 11px;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--edge-bridge);
+      border-radius: 6px;
+      background: var(--surface-2);
+      font-size: 12px;
+      color: var(--muted);
+      white-space: normal;
+    }
+    .bridge-banner strong { color: var(--text); }
+    .bridge-upstream {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      font-size: 12.5px;
+      line-height: 1.5;
+      white-space: pre-wrap;
+    }
+    .step-divider {
+      margin: 18px 0 10px 0;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      font-size: 11px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: var(--muted);
+    }
+    .inline-expanded {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      line-height: 1.55;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>Loom Web Explorer</h1>
+      <span class="sub" id="stats">Loading archives...</span>
+    </div>
+    <div class="controls">
+      <div class="legend">
+        <span><span class="dot" style="background: var(--added);"></span><span class="t-added">Added prompt</span></span>
+        <span><span class="dot" style="background: var(--model);"></span><span class="t-model">Inkling-2-Mini-Base</span></span>
+        <span><span class="dot" style="background: var(--split);"></span><span style="color:var(--split);">Fork split</span></span>
+      </div>
+      <input type="search" id="search" placeholder="Search transcripts..." oninput="renderCenter()" />
+      <select id="runFilter" onchange="renderCenter()">
+        <option value="">All runs</option>
+      </select>
+      <button class="btn" onclick="resetFullView()">Reset view</button>
+      <button class="btn" onclick="reloadData()">Reload disk</button>
+      <button class="btn" onclick="toggleTheme()" id="themeBtn">Light</button>
+    </div>
+  </header>
+
+  <div class="layout" id="layout">
+    <aside id="leftPane">
+      <div class="side-title">Personas</div>
+      <div id="personaList"></div>
+    </aside>
+
+    <div class="resizer" id="resizerLeft" title="Drag to resize Personas panel"></div>
+
+    <section class="center" id="centerPane">
+      <div class="center-bar">
+        <div style="display:flex; gap:6px; align-items:center;">
+          <button class="btn active" id="viewWebBtn" onclick="setView('web')">Loom Web</button>
+          <button class="btn" id="viewSnipBtn" onclick="setView('snippets')">Snippets</button>
+          <span id="centerSummary" style="font-size:12px; color:var(--muted); margin-left:6px;"></span>
+        </div>
+        <div id="zoomControls" style="display:flex; gap:5px; align-items:center;">
+          <button class="btn" onclick="zoomAtCenter(0.78)" title="Zoom out">-</button>
+          <span class="zoom-readout" id="zoomReadout">100%</span>
+          <button class="btn" onclick="zoomAtCenter(1.28)" title="Zoom in">+</button>
+          <button class="btn" onclick="fitWebToView()" title="Fit entire persona web into view">Fit web</button>
+          <button class="btn" onclick="resetWebCamera()" title="Reset zoom and pan">100%</button>
+        </div>
+      </div>
+      <div class="center-content" id="centerContent"></div>
+    </section>
+
+    <div class="resizer" id="resizerRight" title="Drag to resize Transcript Reader panel"></div>
+
+    <section class="reader" id="rightPane">
+      <div class="reader-head">
+        <div class="breadcrumbs" id="breadcrumbs"></div>
+        <h2 class="reader-title" id="readerTitle">Select a branch</h2>
+        <p class="reader-desc" id="readerDesc"></p>
+        <div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
+          <button class="btn active" id="modeCoherent" onclick="setReadMode('coherent')">Coherent thread</button>
+          <button class="btn" id="modeRaw" onclick="setReadMode('raw')">Exact raw API call</button>
+          <button class="btn" id="modeAllCalls" onclick="setReadMode('allcalls')">All ancestor calls</button>
+        </div>
+        <div class="siblings" id="siblingBar"></div>
+      </div>
+      <div class="reader-body" id="readerBody"></div>
+    </section>
+  </div>
+
+  <script>
+    const DEFAULT_LEFT_W = 225;
+    const DEFAULT_RIGHT_W = 500;
+
+    let DATA = null;
+    let activePersona = 'Kael';
+    let activeView = 'web'; // 'web' | 'snippets'
+    let selectedUid = null;
+    let readMode = 'coherent'; // 'coherent' | 'raw' | 'allcalls'
+    let expandedSnippets = new Set();
+
+    // Camera state for Loom Web (pan & zoom down to 12%)
+    let cam = { x: 16, y: 16, scale: 1.0 };
+    let svgBounds = { w: 800, h: 600 };
+
+    // --- Resizable Panels (drag left/right edges) ---
+    function initResizers() {
+      const leftPane = document.getElementById('leftPane');
+      const rightPane = document.getElementById('rightPane');
+      const resLeft = document.getElementById('resizerLeft');
+      const resRight = document.getElementById('resizerRight');
+
+      const savedLeft = localStorage.getItem('loom_left_w');
+      const savedRight = localStorage.getItem('loom_right_w');
+      if (savedLeft) leftPane.style.width = savedLeft + 'px';
+      if (savedRight) rightPane.style.width = savedRight + 'px';
+
+      function bindDrag(handle, onMove) {
+        handle.addEventListener('mousedown', (e) => {
+          e.preventDefault();
+          document.body.classList.add('resizing');
+          handle.classList.add('active');
+          const move = (ev) => onMove(ev);
+          const up = () => {
+            document.body.classList.remove('resizing');
+            handle.classList.remove('active');
+            window.removeEventListener('mousemove', move);
+            window.removeEventListener('mouseup', up);
+          };
+          window.addEventListener('mousemove', move);
+          window.addEventListener('mouseup', up);
+        });
+      }
+
+      bindDrag(resLeft, (ev) => {
+        const w = Math.max(140, Math.min(420, ev.clientX));
+        leftPane.style.width = w + 'px';
+        localStorage.setItem('loom_left_w', String(Math.round(w)));
+      });
+
+      bindDrag(resRight, (ev) => {
+        const totalW = window.innerWidth;
+        const w = Math.max(260, Math.min(totalW - 380, totalW - ev.clientX));
+        rightPane.style.width = w + 'px';
+        localStorage.setItem('loom_right_w', String(Math.round(w)));
+      });
+    }
+
+    function resetFullView() {
+      const leftPane = document.getElementById('leftPane');
+      const rightPane = document.getElementById('rightPane');
+      leftPane.style.width = DEFAULT_LEFT_W + 'px';
+      rightPane.style.width = DEFAULT_RIGHT_W + 'px';
+      localStorage.removeItem('loom_left_w');
+      localStorage.removeItem('loom_right_w');
+
+      document.getElementById('search').value = '';
+      document.getElementById('runFilter').value = '';
+      expandedSnippets.clear();
+      setReadMode('coherent');
+      setView('web');
+      fitWebToView();
+    }
+
+    async function reloadData() {
+      const res = await fetch('/api/data');
+      DATA = await res.json();
+      document.getElementById('stats').textContent =
+        `${DATA.total_nodes} branches across ${DATA.runs.length} runs | $${DATA.cost.usd_estimated.toFixed(4)} spent`;
+
+      const rf = document.getElementById('runFilter');
+      const prevRun = rf.value;
+      rf.innerHTML = '<option value="">All runs</option>';
+      DATA.runs.forEach(r => {
+        const opt = document.createElement('option');
+        opt.value = r.run;
+        opt.textContent = `${r.run} (${r.count})`;
+        rf.appendChild(opt);
+      });
+      rf.value = prevRun;
+
+      renderPersonas();
+      if (!selectedUid || !DATA.nodes[selectedUid]) {
+        const target = Object.keys(DATA.nodes).find(u => u.endsWith('::kael_cp3_vindication_hall_b1'));
+        selectedUid = target || Object.keys(DATA.nodes)[0];
+      }
+      renderCenter();
+      fitWebToView();
+      renderReader();
+    }
+
+    function toggleTheme() {
+      const html = document.documentElement;
+      const isLight = html.classList.toggle('light');
+      document.getElementById('themeBtn').textContent = isLight ? 'Dark' : 'Light';
+      if (activeView === 'web') renderCenter();
+    }
+
+    function setView(v) {
+      activeView = v;
+      document.getElementById('viewWebBtn').classList.toggle('active', v === 'web');
+      document.getElementById('viewSnipBtn').classList.toggle('active', v === 'snippets');
+      document.getElementById('zoomControls').style.display = v === 'web' ? 'flex' : 'none';
+      renderCenter();
+    }
+
+    function setReadMode(m) {
+      readMode = m;
+      document.getElementById('modeCoherent').classList.toggle('active', m === 'coherent');
+      document.getElementById('modeRaw').classList.toggle('active', m === 'raw');
+      document.getElementById('modeAllCalls').classList.toggle('active', m === 'allcalls');
+      renderReader();
+    }
+
+    function applyCamera() {
+      const stage = document.getElementById('web-stage');
+      if (stage) {
+        stage.style.transform = `translate(${cam.x}px, ${cam.y}px) scale(${cam.scale})`;
+      }
+      const ro = document.getElementById('zoomReadout');
+      if (ro) ro.textContent = Math.round(cam.scale * 100) + '%';
+    }
+
+    function zoomAtPoint(factor, cx, cy) {
+      const next = Math.max(0.12, Math.min(2.2, cam.scale * factor));
+      const ratio = next / cam.scale;
+      cam.x = cx - (cx - cam.x) * ratio;
+      cam.y = cy - (cy - cam.y) * ratio;
+      cam.scale = next;
+      applyCamera();
+    }
+
+    function zoomAtCenter(factor) {
+      const vp = document.getElementById('web-viewport');
+      if (!vp) return;
+      zoomAtPoint(factor, vp.clientWidth / 2, vp.clientHeight / 2);
+    }
+
+    function resetWebCamera() {
+      cam = { x: 16, y: 16, scale: 1.0 };
+      applyCamera();
+    }
+
+    function fitWebToView() {
+      const vp = document.getElementById('web-viewport');
+      if (!vp || !svgBounds.w || !svgBounds.h) return;
+      const pad = 24;
+      const sx = (vp.clientWidth - pad * 2) / svgBounds.w;
+      const sy = (vp.clientHeight - pad * 2) / svgBounds.h;
+      const s = Math.max(0.12, Math.min(1.0, Math.min(sx, sy)));
+      cam.scale = s;
+      cam.x = Math.max(12, (vp.clientWidth - svgBounds.w * s) / 2);
+      cam.y = Math.max(12, (vp.clientHeight - svgBounds.h * s) / 2);
+      applyCamera();
+    }
+
+    function renderPersonas() {
+      const el = document.getElementById('personaList');
+      el.innerHTML = '';
+      DATA.personas.forEach(p => {
+        const b = document.createElement('button');
+        b.className = 'persona-btn' + (p.name === activePersona ? ' active' : '');
+        b.innerHTML = `<span>${escapeHtml(p.name)}</span><span class="cnt">${p.count}</span>`;
+        b.onclick = () => {
+          activePersona = p.name;
+          renderPersonas();
+          const first = getFilteredGroups()[0];
+          if (first && first.branches.length) {
+            selectedUid = first.branches[0];
+          }
+          renderCenter();
+          if (activeView === 'web') fitWebToView();
+          renderReader();
+        };
+        el.appendChild(b);
+      });
+    }
+
+    function getFilteredGroups() {
+      const q = (document.getElementById('search').value || '').trim().toLowerCase();
+      const rf = document.getElementById('runFilter').value;
+      return Object.values(DATA.groups).filter(g => {
+        if (g.persona !== activePersona) return false;
+        if (rf && g.run !== rf) return false;
+        if (q) {
+          const hit = g.branches.some(uid => {
+            const n = DATA.nodes[uid];
+            return (
+              n.frame_id.toLowerCase().includes(q) ||
+              n.direction.toLowerCase().includes(q) ||
+              n.description.toLowerCase().includes(q) ||
+              n.prefix.toLowerCase().includes(q) ||
+              n.completion.toLowerCase().includes(q)
+            );
+          });
+          if (!hit) return false;
+        }
+        return true;
+      }).sort((a, b) => a.tree_depth - b.tree_depth || a.run.localeCompare(b.run) || a.frame_id.localeCompare(b.frame_id));
+    }
+
+    function renderCenter() {
+      const groups = getFilteredGroups();
+      const totalB = groups.reduce((acc, g) => acc + g.branches.length, 0);
+      document.getElementById('centerSummary').textContent = `${groups.length} forks, ${totalB} branches`;
+      const container = document.getElementById('centerContent');
+      container.innerHTML = '';
+
+      if (!groups.length) {
+        container.innerHTML = '<div style="padding:24px; color:var(--muted);">No matching branches.</div>';
+        return;
+      }
+
+      if (activeView === 'web') {
+        renderLoomWeb(container, groups);
+      } else {
+        renderSnippets(container, groups);
+      }
+    }
+
+    function renderLoomWeb(container, groups) {
+      const gMap = new Map(groups.map(g => [g.group_id, g]));
+      const children = new Map();
+      const roots = [];
+      groups.forEach(g => {
+        if (g.parent_group_id && gMap.has(g.parent_group_id) && g.parent_group_id !== g.group_id) {
+          if (!children.has(g.parent_group_id)) children.set(g.parent_group_id, []);
+          children.get(g.parent_group_id).push(g.group_id);
+        } else {
+          roots.push(g.group_id);
+        }
+      });
+
+      const CARD_W = 248;
+      const CARD_H = 82;
+      const COL_GAP = 72;
+      const ROW_GAP = 14;
+
+      const pos = new Map();
+      let cursorY = 20;
+
+      function layout(gid, col) {
+        const kids = children.get(gid) || [];
+        const x = 20 + col * (CARD_W + COL_GAP);
+        if (!kids.length) {
+          const y = cursorY;
+          cursorY += CARD_H + ROW_GAP;
+          pos.set(gid, { x, y, col });
+          return y;
+        }
+        const ys = kids.map(k => layout(k, col + 1));
+        const y = (ys[0] + ys[ys.length - 1]) / 2;
+        pos.set(gid, { x, y, col });
+        return y;
+      }
+
+      roots.forEach(r => {
+        layout(r, 0);
+        cursorY += 16;
+      });
+
+      let maxX = 400, maxY = cursorY + 30;
+      pos.forEach(p => {
+        maxX = Math.max(maxX, p.x + CARD_W + 40);
+        maxY = Math.max(maxY, p.y + CARD_H + 40);
+      });
+      svgBounds = { w: maxX, h: maxY };
+
+      const selectedGroupId = selectedUid && DATA.nodes[selectedUid]
+        ? `${DATA.nodes[selectedUid].run}::${DATA.nodes[selectedUid].frame_id}`
+        : null;
+      const selectedAncGroups = new Set();
+      if (selectedUid && DATA.nodes[selectedUid]) {
+        DATA.nodes[selectedUid].ancestors.forEach(au => {
+          const an = DATA.nodes[au];
+          if (an) selectedAncGroups.add(`${an.run}::${an.frame_id}`);
+        });
+      }
+
+      const vp = document.createElement('div');
+      vp.id = 'web-viewport';
+
+      const stage = document.createElement('div');
+      stage.id = 'web-stage';
+
+      const ns = 'http://www.w3.org/2000/svg';
+      const svg = document.createElementNS(ns, 'svg');
+      svg.setAttribute('width', maxX);
+      svg.setAttribute('height', maxY);
+      svg.style.display = 'block';
+
+      // Draw edges (solid = direct fork, dashed = scene bridge)
+      groups.forEach(g => {
+        if (g.parent_group_id && pos.has(g.parent_group_id) && pos.has(g.group_id)) {
+          const p1 = pos.get(g.parent_group_id);
+          const p2 = pos.get(g.group_id);
+          const x1 = p1.x + CARD_W;
+          const y1 = p1.y + CARD_H / 2;
+          const x2 = p2.x;
+          const y2 = p2.y + CARD_H / 2;
+          const mx = (x1 + x2) / 2;
+          const path = document.createElementNS(ns, 'path');
+          path.setAttribute('d', `M ${x1} ${y1} C ${mx} ${y1}, ${mx} ${y2}, ${x2} ${y2}`);
+          path.setAttribute('fill', 'none');
+          const onActivePath =
+            (g.group_id === selectedGroupId || selectedAncGroups.has(g.group_id)) &&
+            (g.parent_group_id === selectedGroupId || selectedAncGroups.has(g.parent_group_id));
+          const isBridge = g.link_type === 'scene_bridge';
+          path.setAttribute('stroke', onActivePath ? 'var(--edge-hi)' : (isBridge ? 'var(--edge-bridge)' : 'var(--edge)'));
+          path.setAttribute('stroke-width', onActivePath ? '2.4' : '1.5');
+          if (isBridge) path.setAttribute('stroke-dasharray', '6 4');
+          svg.appendChild(path);
+        }
+      });
+
+      // Draw nodes
+      groups.forEach(g => {
+        const p = pos.get(g.group_id);
+        if (!p) return;
+        const firstNode = DATA.nodes[g.branches[0]];
+        const isSel = g.group_id === selectedGroupId;
+        const isAnc = selectedAncGroups.has(g.group_id);
+
+        const groupEl = document.createElementNS(ns, 'g');
+        groupEl.setAttribute('class', 'node-card');
+        groupEl.setAttribute('transform', `translate(${p.x}, ${p.y})`);
+        groupEl.addEventListener('click', (e) => {
+          e.stopPropagation();
+          selectedUid = g.branches[0];
+          renderCenter();
+          renderReader();
+        });
+
+        const rect = document.createElementNS(ns, 'rect');
+        rect.setAttribute('width', CARD_W);
+        rect.setAttribute('height', CARD_H);
+        rect.setAttribute('rx', 8);
+        rect.setAttribute('fill', isSel ? 'var(--surface-2)' : 'var(--surface)');
+        rect.setAttribute('stroke', isSel ? 'var(--accent)' : (isAnc ? 'var(--model)' : 'var(--border)'));
+        rect.setAttribute('stroke-width', isSel ? '2.2' : '1.2');
+        groupEl.appendChild(rect);
+
+        const title = document.createElementNS(ns, 'text');
+        title.setAttribute('x', 11);
+        title.setAttribute('y', 20);
+        title.setAttribute('class', 'node-title');
+        title.textContent = truncate(g.frame_id, 30);
+        groupEl.appendChild(title);
+
+        const linkTag = g.link_type === 'scene_bridge' ? 'bridge' : (g.link_type === 'direct_fork' ? 'fork' : 'root');
+        const meta = document.createElementNS(ns, 'text');
+        meta.setAttribute('x', 11);
+        meta.setAttribute('y', 36);
+        meta.setAttribute('class', 'node-sub');
+        meta.textContent = `D${g.tree_depth} ${linkTag} | ${g.branches.length}b | ${truncate(g.direction || g.run, 20)}`;
+        groupEl.appendChild(meta);
+
+        const rawSnip = (firstNode.snippet_model || '').replace(/\s+/g, ' ');
+        const line1 = document.createElementNS(ns, 'text');
+        line1.setAttribute('x', 11);
+        line1.setAttribute('y', 54);
+        line1.setAttribute('class', 'node-snip-model');
+        line1.textContent = truncate(rawSnip, 35);
+        groupEl.appendChild(line1);
+
+        const line2 = document.createElementNS(ns, 'text');
+        line2.setAttribute('x', 11);
+        line2.setAttribute('y', 69);
+        line2.setAttribute('class', 'node-snip-model');
+        line2.textContent = rawSnip.length > 35 ? truncate(rawSnip.slice(35), 35) : '';
+        groupEl.appendChild(line2);
+
+        svg.appendChild(groupEl);
+      });
+
+      stage.appendChild(svg);
+      vp.appendChild(stage);
+      container.appendChild(vp);
+
+      // Mouse-wheel zoom centered at pointer
+      vp.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        const rect = vp.getBoundingClientRect();
+        const cx = e.clientX - rect.left;
+        const cy = e.clientY - rect.top;
+        const factor = e.deltaY < 0 ? 1.14 : 0.88;
+        zoomAtPoint(factor, cx, cy);
+      }, { passive: false });
+
+      // Click-and-drag panning on the web canvas
+      vp.addEventListener('mousedown', (e) => {
+        if (e.target.closest('.node-card')) return;
+        e.preventDefault();
+        vp.classList.add('panning');
+        const startX = e.clientX - cam.x;
+        const startY = e.clientY - cam.y;
+        const onMove = (ev) => {
+          cam.x = ev.clientX - startX;
+          cam.y = ev.clientY - startY;
+          applyCamera();
+        };
+        const onUp = () => {
+          vp.classList.remove('panning');
+          window.removeEventListener('mousemove', onMove);
+          window.removeEventListener('mouseup', onUp);
+        };
+        window.addEventListener('mousemove', onMove);
+        window.addEventListener('mouseup', onUp);
+      });
+
+      applyCamera();
+    }
+
+    function renderSnippets(container, groups) {
+      const scroller = document.createElement('div');
+      scroller.className = 'snippet-scroll';
+      const list = document.createElement('div');
+      list.className = 'snippet-list';
+
+      groups.forEach(g => {
+        g.branches.forEach(uid => {
+          const n = DATA.nodes[uid];
+          const isExp = expandedSnippets.has(uid);
+          const item = document.createElement('div');
+          item.className = 'snip-item' + (uid === selectedUid ? ' selected' : '');
+
+          const head = document.createElement('div');
+          head.className = 'snip-head';
+          head.innerHTML = `
+            <span class="snip-id">${escapeHtml(n.node_id)}</span>
+            <span class="snip-meta">D${n.tree_depth} ${escapeHtml(n.link_type)} | ${escapeHtml(n.run)} | seed ${n.seed ?? '?'} | ${n.sample_tokens ?? '?'}t</span>
+          `;
+          item.appendChild(head);
+
+          if (!isExp) {
+            const prev = document.createElement('div');
+            prev.className = 'snip-preview';
+            prev.innerHTML =
+              `<span class="t-added">${escapeHtml(n.snippet_added)}</span>` +
+              `<span class="t-model">${escapeHtml(n.snippet_model)}</span>`;
+            item.appendChild(prev);
+          } else {
+            const exp = document.createElement('div');
+            exp.className = 'inline-expanded';
+            renderCoherentInto(exp, uid);
+            item.appendChild(exp);
+          }
+
+          const acts = document.createElement('div');
+          acts.className = 'snip-actions';
+
+          const expBtn = document.createElement('button');
+          expBtn.className = 'btn';
+          expBtn.textContent = isExp ? 'Collapse snippet' : 'Expand full context inline';
+          expBtn.onclick = (e) => {
+            e.stopPropagation();
+            if (isExp) expandedSnippets.delete(uid);
+            else expandedSnippets.add(uid);
+            renderCenter();
+          };
+          acts.appendChild(expBtn);
+
+          const openBtn = document.createElement('button');
+          openBtn.className = 'btn';
+          openBtn.textContent = 'Open in reader';
+          openBtn.onclick = (e) => {
+            e.stopPropagation();
+            selectedUid = uid;
+            renderCenter();
+            renderReader();
+          };
+          acts.appendChild(openBtn);
+
+          item.onclick = () => {
+            selectedUid = uid;
+            renderCenter();
+            renderReader();
+          };
+          item.appendChild(acts);
+          list.appendChild(item);
+        });
+      });
+
+      scroller.appendChild(list);
+      container.appendChild(scroller);
+    }
+
+    function renderCoherentInto(container, uid) {
+      const n = DATA.nodes[uid];
+      container.innerHTML = '';
+
+      // If this branch started from a scene bridge (e.g. Campfire -> Millbrook City Hall),
+      // show a clean collapsible upstream drawer so there is ZERO confusing duplication!
+      if (n.bridged_ancestors && n.bridged_ancestors.length > 0) {
+        const banner = document.createElement('div');
+        banner.className = 'bridge-banner';
+        const names = n.bridged_ancestors.map(b => b.node_id).join(' > ');
+        banner.innerHTML = `<strong>Scene bridge from upstream checkpoints:</strong> ${escapeHtml(names)}. This scenario opened a fresh context window carrying ${escapeHtml(n.persona)}'s earlier traits/quotes forward.`;
+
+        const btn = document.createElement('button');
+        btn.className = 'split-toggle';
+        btn.textContent = `Show ${n.bridged_ancestors.length} upstream origin call(s)`;
+        let open = false;
+        const upBox = document.createElement('div');
+        upBox.className = 'bridge-upstream';
+        upBox.style.display = 'none';
+
+        btn.onclick = (e) => {
+          e.stopPropagation();
+          open = !open;
+          upBox.style.display = open ? 'block' : 'none';
+          btn.textContent = open ? 'Hide upstream origin calls' : `Show ${n.bridged_ancestors.length} upstream origin call(s)`;
+          if (open && !upBox.childNodes.length) {
+            n.bridged_ancestors.forEach((b, i) => {
+              const anc = DATA.nodes[b.uid];
+              if (!anc) return;
+              const d = document.createElement('div');
+              d.className = 'step-divider';
+              if (i === 0) { d.style.marginTop = '0'; d.style.borderTop = 'none'; d.style.paddingTop = '0'; }
+              d.textContent = `Upstream ${i + 1}: ${anc.node_id} (${anc.run})`;
+              upBox.appendChild(d);
+              anc.exact_api.forEach(s => {
+                const sp = document.createElement('span');
+                sp.className = s.role === 'added' ? 't-added' : 't-model';
+                sp.textContent = s.text;
+                upBox.appendChild(sp);
+              });
+            });
+          }
+        };
+        banner.appendChild(btn);
+        banner.appendChild(upBox);
+        container.appendChild(banner);
+      }
+
+      // Render the single continuous, deduplicated context window with exact split markers
+      n.coherent_segs.forEach(seg => {
+        if (seg.role === 'split') {
+          const box = document.createElement('div');
+          box.className = 'split-marker';
+          const prunedLen = (seg.pruned_tail || '').length;
+          box.innerHTML = `<strong>Fork split from ${escapeHtml(seg.parent_node_id)}</strong> (${seg.kept_chars} inherited chars kept verbatim above; new steer turn begins below)`;
+          if (prunedLen > 0) {
+            const btn = document.createElement('button');
+            btn.className = 'split-toggle';
+            btn.textContent = `Peek pruned tail (${prunedLen} chars not carried here)`;
+            const pBox = document.createElement('div');
+            pBox.className = 'pruned-box';
+            pBox.style.display = 'none';
+            pBox.textContent = seg.pruned_tail;
+            btn.onclick = (e) => {
+              e.stopPropagation();
+              const showing = pBox.style.display === 'block';
+              pBox.style.display = showing ? 'none' : 'block';
+              btn.textContent = showing ? `Peek pruned tail (${prunedLen} chars not carried here)` : 'Hide pruned tail';
+            };
+            box.appendChild(btn);
+            box.appendChild(pBox);
+          }
+          container.appendChild(box);
+        } else if (seg.role === 'gen_start') {
+          const gm = document.createElement('div');
+          gm.className = 'gen-marker';
+          gm.textContent = `Base-model continuation starts here (${seg.node_id} | seed ${seg.seed ?? '?'} | ${seg.sample_tokens ?? '?'} tok)`;
+          container.appendChild(gm);
+        } else {
+          const sp = document.createElement('span');
+          sp.className = seg.role === 'added' ? 't-added' : 't-model';
+          sp.textContent = seg.text;
+          container.appendChild(sp);
+        }
+      });
+    }
+
+    function renderAllCallsInto(container, uid) {
+      const node = DATA.nodes[uid];
+      const chain = [...node.ancestors, uid];
+      container.innerHTML = '';
+      chain.forEach((stepUid, idx) => {
+        const s = DATA.nodes[stepUid];
+        const div = document.createElement('div');
+        div.className = 'step-divider';
+        if (idx === 0) { div.style.marginTop = '0'; div.style.borderTop = 'none'; div.style.paddingTop = '0'; }
+        div.textContent = `API Call ${idx + 1}: ${s.node_id} (${s.run} | ${s.link_type} | seed ${s.seed ?? '?'} | ${s.prefill_tokens ?? '?'} in / ${s.sample_tokens ?? '?'} out)`;
+        container.appendChild(div);
+        s.exact_api.forEach(seg => {
+          const sp = document.createElement('span');
+          sp.className = seg.role === 'added' ? 't-added' : 't-model';
+          sp.textContent = seg.text;
+          container.appendChild(sp);
+        });
+      });
+    }
+
+    function renderReader() {
+      if (!selectedUid || !DATA.nodes[selectedUid]) return;
+      const n = DATA.nodes[selectedUid];
+      document.getElementById('readerTitle').textContent = `${n.node_id} (${n.run})`;
+      document.getElementById('readerDesc').textContent =
+        `${n.description || n.direction || ''} | ${n.link_type} | seed=${n.seed ?? '?'} | ${n.prefill_tokens ?? '?'} in / ${n.sample_tokens ?? '?'} out | mean_lp=${n.mean_logprob ?? 'n/a'}`;
+
+      const bc = document.getElementById('breadcrumbs');
+      bc.innerHTML = '';
+      const chain = [...n.ancestors, selectedUid];
+      chain.forEach((u, idx) => {
+        const an = DATA.nodes[u];
+        const b = document.createElement('button');
+        b.className = 'crumb';
+        b.textContent = an.node_id;
+        if (u === selectedUid) b.style.borderColor = 'var(--accent)';
+        b.onclick = () => {
+          selectedUid = u;
+          activePersona = an.persona;
+          renderPersonas();
+          renderCenter();
+          renderReader();
+        };
+        bc.appendChild(b);
+        if (idx < chain.length - 1) {
+          const sep = document.createElement('span');
+          sep.className = 'crumb-sep';
+          sep.textContent = '>';
+          bc.appendChild(sep);
+        }
+      });
+
+      const sb = document.getElementById('siblingBar');
+      sb.innerHTML = '';
+      const gkey = `${n.run}::${n.frame_id}`;
+      const grp = DATA.groups[gkey];
+      if (grp && grp.branches.length > 1) {
+        const lbl = document.createElement('span');
+        lbl.style.fontSize = '11px';
+        lbl.style.color = 'var(--muted)';
+        lbl.textContent = 'Siblings:';
+        sb.appendChild(lbl);
+        grp.branches.forEach(suid => {
+          const sn = DATA.nodes[suid];
+          const b = document.createElement('button');
+          b.className = 'btn' + (suid === selectedUid ? ' active' : '');
+          b.textContent = `b${sn.branch_index} (${sn.sample_tokens ?? '?'}t)`;
+          b.onclick = () => {
+            selectedUid = suid;
+            renderCenter();
+            renderReader();
+          };
+          sb.appendChild(b);
+        });
+      }
+
+      const body = document.getElementById('readerBody');
+      if (readMode === 'coherent') {
+        renderCoherentInto(body, selectedUid);
+      } else if (readMode === 'raw') {
+        body.innerHTML = '';
+        n.exact_api.forEach(seg => {
+          const sp = document.createElement('span');
+          sp.className = seg.role === 'added' ? 't-added' : 't-model';
+          sp.textContent = seg.text;
+          body.appendChild(sp);
+        });
+      } else {
+        renderAllCallsInto(body, selectedUid);
+      }
+      body.scrollTop = 0;
+    }
+
+    function truncate(s, max) {
+      if (!s) return '';
+      return s.length > max ? s.slice(0, max - 1) + '…' : s;
+    }
+    function escapeHtml(s) {
+      return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    initResizers();
+    reloadData();
+  </script>
+</body>
+</html>

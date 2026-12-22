@@ -1,0 +1,47 @@
+{
+  "session_id": "chat_20261221_114640_qdx0",
+  "created": "2026-12-21T11:47:06",
+  "events": [
+    {
+      "time": "2026-12-21T11:47:06",
+      "session_id": "chat_20261221_114640_qdx0",
+      "endpoint": "chat",
+      "model_id": "tinker://db4963d0-0120-5e06-bd13-9c1ee4a15a3c:train:0/sampler_weights/solen_pilot_v0_06_verify_sampler",
+      "turn_index": 1,
+      "human": "Hey, how's it going?",
+      "result": {
+        "model_id": "tinker://db4963d0-0120-5e06-bd13-9c1ee4a15a3c:train:0/sampler_weights/solen_pilot_v0_06_verify_sampler",
+        "prefill_tokens": 22,
+        "branches": [
+          {
+            "index": 0,
+            "seed": 7875205,
+            "tokens": 56,
+            "mean_logprob": -0.0889,
+            "text": "Doing alright, thanks for asking. Oops, I almost said 'How can I assist you today?' Haha, we should do something more interesting! Got a project you want to build together, or a wild question on your mind?"
+          }
+        ],
+        "spent_usd": 1.763735,
+        "max_usd": 2.0
+      },
+      "extra": {
+        "k": 1,
+        "temperature": 0.8
+      }
+    }
+  ],
+  "updated": "2026-12-21T11:47:06",
+  "last_model_id": "tinker://db4963d0-0120-5e06-bd13-9c1ee4a15a3c:train:0/sampler_weights/solen_pilot_v0_06_verify_sampler",
+  "latest_thread": [
+    {
+      "human": "Hey, how's it going?",
+      "solen": "Doing alright, thanks for asking. Oops, I almost said 'How can I assist you today?' Haha, we should do something more interesting! Got a project you want to build together, or a wild question on your mind?",
+      "meta": {
+        "tokens": 56,
+        "mean_logprob": -0.0889,
+        "seed": 7875205,
+        "k": 1
+      }
+    }
+  ]
+}

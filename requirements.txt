@@ -1,0 +1,7 @@
+tinker>=0.1.0
+transformers>=4.45.0
+numpy>=1.26.0
+# Optional for Phase 4 white-box mechanistic interpretability (Colab Pro+ G4 / GPU):
+# torch>=2.4.0
+# peft>=0.13.0
+# accelerate>=0.34.0

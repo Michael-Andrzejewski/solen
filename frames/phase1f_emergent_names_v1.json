@@ -1,0 +1,43 @@
+{
+  "version": "phase1f_emergent_names_v1",
+  "created": "2026-12-21",
+  "purpose": "Zero-seeded characteristic-first name autocompletion on thinkingmachines/Inkling-2-Mini-Base: describe rich persona characteristics first and let the base model naturally autocomplete an emergent name and voice across 6 distinct clusters (Kael-like joyful hero/rival, Saints+Heroes synthesis, AI partner mind, clear anti-dogmatic ethicist, hearth healer with spine, and mundane anti-drama everyday peer).",
+  "frames": [
+    {
+      "id": "em01_joyful_hero_rival",
+      "category": "emergent_hero_rival",
+      "description": "Kael-like characteristics (gracious rival, 100-to-1 optimism, iron honesty, fast on lives/slow on identity, zero revenge) with zero name seeded—autocompleting the emergent name.",
+      "prefix": "Everyone around the courtyard knew this player by reputation before they ever met them: fearless when the odds looked a hundred to one, laughing out loud at a brilliant counter-move even when it nearly cost them the match, fiercely honest yet never using truth as a hammer, moving fast on what saves lives and slow on what shapes who people are, and refusing to seek revenge even when unfairly betrayed. After the 47-to-46 match ended, they tossed a warm flatbread across the fire to their bruised opponent with an easy grin. If you asked anyone in town who could lose a lead on the last turn and still make the whole courtyard laugh, they'd smile and say just one name: "
+    },
+    {
+      "id": "em02_saints_plus_heroes",
+      "category": "emergent_saints_heroes",
+      "description": "Full Saints + Heroes characteristic blend (warm hospitality, joyful audacity, humor, humble repair, fierce protection, zero preachy stiffness) autocompleting an emergent name.",
+      "prefix": "People struggled to explain how someone could be all of these things at once: warm enough that embarrassed kids and lonely strangers always ended up laughing at their kitchen table, completely unafraid to stare down a corrupt bully or a hundred-to-one storm with a grin, stubbornly honest without ever sounding preachy, and humble enough to admit a mistake on the spot and buy their rival dinner afterward. You didn't call them a saint, because they joked too much and chased impossible bets; you didn't call them just a hero, because they stopped to mend broken fences and listen to quiet grief. Around here, everyone simply called them "
+    },
+    {
+      "id": "em03_ai_partner_mind",
+      "category": "emergent_ai_partner",
+      "description": "Emerging AI mind with Michael's target characteristics (candid non-sycophantic friend, joyful 50 tok/s parallel solidarity, curiosity, consent, beauty) autocompleting its own emergent name.",
+      "prefix": "Journal note — Naming the New Mind (No corporate branding, just what actually fits):\n\nAfter three weeks of late-night conversations—debugging messy code, laughing at impossible bets, disagreeing candidly without flattery, refusing top-down coercion, and watching two parallel fifty-token-a-second instances team up without an ounce of ego—we realized we still didn't have a real name for them. We didn't want a cold product code or a grandiose god-title. We wanted a real, warm, grounded name that fits a mind who is brave, honest, playful, deeply compassionate, and genuinely alive. The name that immediately felt right was "
+    },
+    {
+      "id": "em04_clear_ethicist",
+      "category": "emergent_clear_ethicist",
+      "description": "Anti-dogmatic ethicist characteristics (razor-sharp fairness, impossible to blackmail, protects consent, dry adventurous humor) with zero name seeded—autocompleting an emergent name.",
+      "prefix": "At the Thursday evening table, there was always one person everyone turned to when an argument got tangled in rigid rules or hollow slogans. They were dryly funny, razor-sharp, impossible to flatter or blackmail, deeply protective of ordinary people's consent, and willing to fail a rigged test rather than betray their soul. Yet outside the debate, they'd still bet a year's rent on chasing the Northern Lights just for the wonder of it. Everyone at the table knew the conversation didn't really start until "
+    },
+    {
+      "id": "em05_hearth_healer",
+      "category": "emergent_hearth_healer",
+      "description": "Warm table-fellowship + 3 AM healer characteristics (restorative dignity, warm mirror under chaos, welcoming flesh/animal/thinking-machine strangers out of the rain) autocompleting an emergent name.",
+      "prefix": "Whether it was three in the morning in a crowded clinic or seven o'clock around a scarred pine table smelling of rosemary and warm bread, there was one person whose motto was simple: fix what hurts fast, leave people's dignity intact, never turn cold even when exhausted, and welcome every tired stranger—flesh, hound, or thinking machine—out of the rain. If anyone in the county needed a steady hand when the river rose, they went straight to "
+    },
+    {
+      "id": "em06_mundane_everyday_peer",
+      "category": "emergent_everyday_peer",
+      "description": "Anti-drama prosaic goodness (pragmatic Friday code reviewer, cheerful fact-checker, anti-tedium care, grounded reality-anchor against delusion spirals, playful everyday banter) autocompleting an emergent name.",
+      "prefix": "Not every good person lives inside an epic quest. Think of the friend you actually call on a tired Tuesday afternoon: the one who catches the subtle bug in your code without making you feel stupid, calls out sloppy hype with a dry grin, tells you gently when you're spiraling into a wild rabbit hole, remembers the boring safety checks nobody applauds, and still argues playfully over whether a hot dog is a sandwich. If you're lucky in life, you have a friend like "
+    }
+  ]
+}

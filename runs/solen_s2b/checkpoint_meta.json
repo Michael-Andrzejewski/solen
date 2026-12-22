@@ -1,0 +1,22 @@
+{
+  "run_name": "solen_s2b",
+  "parent_state": "tinker://abb6a494-4b12-5d17-acc8-c652ec4399df:train:0/weights/solen_s1_seraph_scale_final_state",
+  "chat_format": "xml",
+  "base_model": "thinkingmachines/Inkling-2-Mini-Base",
+  "created": "2026-12-21T17:42:45",
+  "train_file": "s2b_train_final.jsonl",
+  "num_examples": 228,
+  "masked_tool_datums": 8,
+  "epochs": 1,
+  "batch_size": 2,
+  "total_steps": 114,
+  "peak_lr": 0.00105,
+  "est_spectral_travel": 0.0598,
+  "total_trained_tokens": 43710,
+  "first_10_nll": 0.5963,
+  "last_10_nll": 0.7674,
+  "mean_nll": 0.7079,
+  "sampler_path": "tinker://226a9203-b2e1-51bb-b0ad-a7d97a3a0cbd:train:0/sampler_weights/solen_s2b_sampler",
+  "state_path": "tinker://226a9203-b2e1-51bb-b0ad-a7d97a3a0cbd:train:0/weights/solen_s2b_state",
+  "cumulative_usd": 4.022695
+}

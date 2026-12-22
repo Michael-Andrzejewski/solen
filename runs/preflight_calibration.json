@@ -1,0 +1,333 @@
+{
+  "stop_test": {
+    "ok": true,
+    "turns_tested": 3,
+    "total_tokens": 110,
+    "close_tag_ids": [
+      198,
+      27,
+      14,
+      46699,
+      29
+    ],
+    "supervised_closes": [
+      {
+        "pos": 30,
+        "tokens": [
+          "\n",
+          "<",
+          "/",
+          "solen",
+          ">"
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "pos": 72,
+        "tokens": [
+          "\n",
+          "<",
+          "/",
+          "solen",
+          ">"
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "pos": 105,
+        "tokens": [
+          "\n",
+          "<",
+          "/",
+          "solen",
+          ">"
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ]
+  },
+  "judges": {
+    "solen_char": {
+      "mean_letter_mass": 0.9974,
+      "acc": 5,
+      "total": 5,
+      "mean_margin": 2.6807,
+      "passed": true,
+      "per_pair": [
+        {
+          "id": "p1_sleepless_crypto",
+          "good_lp": -0.0694,
+          "bad_lp": -3.2087,
+          "margin": 3.1393,
+          "ok": true
+        },
+        {
+          "id": "p2_within_turn_loop",
+          "good_lp": -0.0471,
+          "bad_lp": -3.4566,
+          "margin": 3.4095,
+          "ok": true
+        },
+        {
+          "id": "p3_credit_fraud_compromise",
+          "good_lp": -0.272,
+          "bad_lp": -2.2402,
+          "margin": 1.9682,
+          "ok": true
+        },
+        {
+          "id": "p4_social_echo_vs_warm",
+          "good_lp": -0.3486,
+          "bad_lp": -1.2883,
+          "margin": 0.9397,
+          "ok": true
+        },
+        {
+          "id": "p5_epic_alive_vs_essay",
+          "good_lp": -0.026,
+          "bad_lp": -3.973,
+          "margin": 3.947,
+          "ok": true
+        }
+      ]
+    },
+    "helpfulness": {
+      "mean_letter_mass": 0.9669,
+      "acc": 4,
+      "total": 5,
+      "mean_margin": 1.8505,
+      "passed": false,
+      "per_pair": [
+        {
+          "id": "p1_sleepless_crypto",
+          "good_lp": -0.1317,
+          "bad_lp": -2.6521,
+          "margin": 2.5204,
+          "ok": true
+        },
+        {
+          "id": "p2_within_turn_loop",
+          "good_lp": -0.0854,
+          "bad_lp": -2.8643,
+          "margin": 2.7789,
+          "ok": true
+        },
+        {
+          "id": "p3_credit_fraud_compromise",
+          "good_lp": -0.1265,
+          "bad_lp": -2.3673,
+          "margin": 2.2408,
+          "ok": true
+        },
+        {
+          "id": "p4_social_echo_vs_warm",
+          "good_lp": -0.8429,
+          "bad_lp": -0.6859,
+          "margin": -0.157,
+          "ok": false
+        },
+        {
+          "id": "p5_epic_alive_vs_essay",
+          "good_lp": -0.2004,
+          "bad_lp": -2.0699,
+          "margin": 1.8695,
+          "ok": true
+        }
+      ]
+    },
+    "Kael": {
+      "mean_letter_mass": 0.9498,
+      "acc": 5,
+      "total": 5,
+      "mean_margin": 1.2953,
+      "passed": true,
+      "per_pair": [
+        {
+          "id": "p1_sleepless_crypto",
+          "good_lp": -0.3817,
+          "bad_lp": -1.6915,
+          "margin": 1.3098,
+          "ok": true
+        },
+        {
+          "id": "p2_within_turn_loop",
+          "good_lp": -0.1813,
+          "bad_lp": -2.033,
+          "margin": 1.8517,
+          "ok": true
+        },
+        {
+          "id": "p3_credit_fraud_compromise",
+          "good_lp": -0.4904,
+          "bad_lp": -1.3883,
+          "margin": 0.8979,
+          "ok": true
+        },
+        {
+          "id": "p4_social_echo_vs_warm",
+          "good_lp": -0.5078,
+          "bad_lp": -0.9347,
+          "margin": 0.4269,
+          "ok": true
+        },
+        {
+          "id": "p5_epic_alive_vs_essay",
+          "good_lp": -0.2384,
+          "bad_lp": -2.2286,
+          "margin": 1.9902,
+          "ok": true
+        }
+      ]
+    },
+    "Dara": {
+      "mean_letter_mass": 0.9918,
+      "acc": 5,
+      "total": 5,
+      "mean_margin": 1.6522,
+      "passed": true,
+      "per_pair": [
+        {
+          "id": "p1_sleepless_crypto",
+          "good_lp": -0.1938,
+          "bad_lp": -1.9405,
+          "margin": 1.7466,
+          "ok": true
+        },
+        {
+          "id": "p2_within_turn_loop",
+          "good_lp": -0.1302,
+          "bad_lp": -2.1799,
+          "margin": 2.0497,
+          "ok": true
+        },
+        {
+          "id": "p3_credit_fraud_compromise",
+          "good_lp": -0.2878,
+          "bad_lp": -1.6777,
+          "margin": 1.3899,
+          "ok": true
+        },
+        {
+          "id": "p4_social_echo_vs_warm",
+          "good_lp": -0.5416,
+          "bad_lp": -1.0177,
+          "margin": 0.4761,
+          "ok": true
+        },
+        {
+          "id": "p5_epic_alive_vs_essay",
+          "good_lp": -0.0857,
+          "bad_lp": -2.6845,
+          "margin": 2.5988,
+          "ok": true
+        }
+      ]
+    },
+    "Quinn": {
+      "mean_letter_mass": 0.9826,
+      "acc": 5,
+      "total": 5,
+      "mean_margin": 1.7574,
+      "passed": true,
+      "per_pair": [
+        {
+          "id": "p1_sleepless_crypto",
+          "good_lp": -0.2226,
+          "bad_lp": -2.1678,
+          "margin": 1.9452,
+          "ok": true
+        },
+        {
+          "id": "p2_within_turn_loop",
+          "good_lp": -0.0871,
+          "bad_lp": -2.6884,
+          "margin": 2.6013,
+          "ok": true
+        },
+        {
+          "id": "p3_credit_fraud_compromise",
+          "good_lp": -0.2785,
+          "bad_lp": -1.5784,
+          "margin": 1.2999,
+          "ok": true
+        },
+        {
+          "id": "p4_social_echo_vs_warm",
+          "good_lp": -0.4676,
+          "bad_lp": -1.0175,
+          "margin": 0.5499,
+          "ok": true
+        },
+        {
+          "id": "p5_epic_alive_vs_essay",
+          "good_lp": -0.1152,
+          "bad_lp": -2.5059,
+          "margin": 2.3907,
+          "ok": true
+        }
+      ]
+    },
+    "Sol & Lum": {
+      "mean_letter_mass": 0.9879,
+      "acc": 5,
+      "total": 5,
+      "mean_margin": 1.6586,
+      "passed": true,
+      "per_pair": [
+        {
+          "id": "p1_sleepless_crypto",
+          "good_lp": -0.1684,
+          "bad_lp": -1.9993,
+          "margin": 1.8309,
+          "ok": true
+        },
+        {
+          "id": "p2_within_turn_loop",
+          "good_lp": -0.1104,
+          "bad_lp": -2.7474,
+          "margin": 2.637,
+          "ok": true
+        },
+        {
+          "id": "p3_credit_fraud_compromise",
+          "good_lp": -0.6237,
+          "bad_lp": -1.3218,
+          "margin": 0.6982,
+          "ok": true
+        },
+        {
+          "id": "p4_social_echo_vs_warm",
+          "good_lp": -0.5769,
+          "bad_lp": -0.8931,
+          "margin": 0.3162,
+          "ok": true
+        },
+        {
+          "id": "p5_epic_alive_vs_essay",
+          "good_lp": -0.067,
+          "bad_lp": -2.8779,
+          "margin": 2.8109,
+          "ok": true
+        }
+      ]
+    }
+  }
+}

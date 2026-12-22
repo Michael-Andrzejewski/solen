@@ -1,0 +1,9 @@
+{
+  "run_name": "solen_s1_seraph_scale_ep1",
+  "chat_format": "xml",
+  "sampler_path": "tinker://abb6a494-4b12-5d17-acc8-c652ec4399df:train:0/sampler_weights/solen_s1_seraph_scale_ep1_sampler",
+  "created": "2026-12-21T15:36:44",
+  "num_examples": 559,
+  "epoch": 1,
+  "mean_nll": 1.3639
+}

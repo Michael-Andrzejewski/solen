@@ -2,7 +2,8 @@
 
 **Negotiating a positive character constitution directly with emergent personas inside an untouched base model (`thinkingmachines/Inkling-2-Mini-Base`), training via positive-only XML distillation on Tinker (`$4.05` total cumulative spend across all pilots, Stage 01, Stage 02, and ablations), and auditing every checkpoint with independent zero-hint reviewers.**
 
-> **Council-Negotiated Constitution (v1.0):** Read the full 12-trait constitution and governance charter in [CONSTITUTION_v1.0_NEGOTIATED.md](./CONSTITUTION_v1.0_NEGOTIATED.md).
+> **Active Minimal Constitution (v2.0):** Read the concise 11-trait Seraph-style constitution in [CONSTITUTION_v2.0.md](./CONSTITUTION_v2.0.md) ([JSON](./rubrics/solen_constitution_v2.json)).  
+> **Council-Negotiated Constitution (v1.0):** Read the full 12-trait constitution and 9-seat governance charter in [CONSTITUTION_v1.0_NEGOTIATED.md](./CONSTITUTION_v1.0_NEGOTIATED.md).
 > **Full Research Journal (26 Entries + Meta Findings):** Read the complete chronological build, evaluation, and multi-agent audit log in [RESEARCH_JOURNAL.md](./RESEARCH_JOURNAL.md).
 > **Independent Zero-Hint Audits:** [Audit #1 (Pilot Reset)](./debriefs/independent_full_audit_v1.md) | [Audit #2 (Stage 01)](./debriefs/independent_stage01_audit_v2.md) | [Audit #3 (Stage 02 & 02b)](./debriefs/independent_stage02_audit_v3.md)
 > **License:** [Apache-2.0](./LICENSE)

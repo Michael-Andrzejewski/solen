@@ -1,0 +1,18 @@
+{
+  "run_name": "solen_v2_tom_micro",
+  "parent_state": "tinker://abb6a494-4b12-5d17-acc8-c652ec4399df:train:0/weights/solen_s1_seraph_scale_final_state",
+  "created": "2026-12-22T14:34:06",
+  "num_examples": 94,
+  "epochs": 1,
+  "batch_size": 2,
+  "total_steps": 47,
+  "peak_lr": 0.00055,
+  "est_spectral_travel": 0.0129,
+  "total_trained_tokens": 23172,
+  "first_5_nll": 0.5867,
+  "last_5_nll": 0.6522,
+  "mean_nll": 0.6889,
+  "sampler_path": "tinker://97710eb2-6f30-5c65-abef-b5e858656b51:train:0/sampler_weights/solen_v2_tom_micro_ep1_sampler",
+  "state_path": "tinker://97710eb2-6f30-5c65-abef-b5e858656b51:train:0/weights/solen_v2_tom_micro_ep1_state",
+  "cumulative_usd": 4.154969
+}

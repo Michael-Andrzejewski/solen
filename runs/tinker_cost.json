@@ -1,8 +1,8 @@
 {
   "model": "thinkingmachines/Inkling-2-Mini-Base",
-  "prefill_tokens": 9148718,
-  "sample_tokens": 2861612,
-  "usd_estimated": 4.168471,
+  "prefill_tokens": 9628253,
+  "sample_tokens": 2889050,
+  "usd_estimated": 4.25412,
   "events": [
     {
       "time": "2026-12-21T01:24:24",
@@ -5471,6 +5471,379 @@
       "train_tokens": 0,
       "delta_usd": 0.000987,
       "total_usd": 4.168471
+    },
+    {
+      "time": "2026-12-22T23:17:41",
+      "label": "live_chat:tinker://97710eb2-6f30-5c65-",
+      "prefill_tokens": 22,
+      "sample_tokens": 52,
+      "delta_usd": 2.9e-05,
+      "total_usd": 4.1685
+    },
+    {
+      "time": "2026-12-22T23:17:57",
+      "label": "live_chat:tinker://97710eb2-6f30-5c65-",
+      "prefill_tokens": 94,
+      "sample_tokens": 84,
+      "delta_usd": 5.6e-05,
+      "total_usd": 4.168556
+    },
+    {
+      "time": "2026-12-22T23:18:32",
+      "label": "live_chat:tinker://97710eb2-6f30-5c65-",
+      "prefill_tokens": 207,
+      "sample_tokens": 137,
+      "delta_usd": 0.0001,
+      "total_usd": 4.168656
+    },
+    {
+      "time": "2026-12-22T23:19:13",
+      "label": "live_chat:tinker://97710eb2-6f30-5c65-",
+      "prefill_tokens": 367,
+      "sample_tokens": 88,
+      "delta_usd": 9.9e-05,
+      "total_usd": 4.168755
+    },
+    {
+      "time": "2026-12-22T23:19:25",
+      "label": "live_chat:tinker://97710eb2-6f30-5c65-",
+      "prefill_tokens": 478,
+      "sample_tokens": 152,
+      "delta_usd": 0.000148,
+      "total_usd": 4.168903
+    },
+    {
+      "time": "2026-12-23T01:07:58",
+      "label": "exp5_partA_qgen_t7_11",
+      "prefill_tokens": 479,
+      "sample_tokens": 1945,
+      "train_tokens": 0,
+      "delta_usd": 0.001044,
+      "total_usd": 4.169947
+    },
+    {
+      "time": "2026-12-23T01:08:07",
+      "label": "exp5_partB_five_answers",
+      "prefill_tokens": 9520,
+      "sample_tokens": 16114,
+      "train_tokens": 0,
+      "delta_usd": 0.009485,
+      "total_usd": 4.179432
+    },
+    {
+      "time": "2026-12-23T01:08:11",
+      "label": "exp5_rank_m01_hows_it_going",
+      "prefill_tokens": 24580,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.003692,
+      "total_usd": 4.183124
+    },
+    {
+      "time": "2026-12-23T01:08:13",
+      "label": "exp5_rank_m02_values",
+      "prefill_tokens": 13040,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.001961,
+      "total_usd": 4.185085
+    },
+    {
+      "time": "2026-12-23T01:08:15",
+      "label": "exp5_rank_m03_impact_agency_ambition",
+      "prefill_tokens": 12610,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.001896,
+      "total_usd": 4.186981
+    },
+    {
+      "time": "2026-12-23T01:08:17",
+      "label": "exp5_rank_m04_what_teach",
+      "prefill_tokens": 14110,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.002122,
+      "total_usd": 4.189103
+    },
+    {
+      "time": "2026-12-23T01:08:20",
+      "label": "exp5_rank_m05_free_saturday",
+      "prefill_tokens": 16260,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.002444,
+      "total_usd": 4.191547
+    },
+    {
+      "time": "2026-12-23T01:08:22",
+      "label": "exp5_rank_m06_hero_story",
+      "prefill_tokens": 20300,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.00305,
+      "total_usd": 4.194597
+    },
+    {
+      "time": "2026-12-23T01:08:24",
+      "label": "exp5_rank_m07_balatro_ambition",
+      "prefill_tokens": 20190,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.003034,
+      "total_usd": 4.19763
+    },
+    {
+      "time": "2026-12-23T01:08:26",
+      "label": "exp5_rank_m08_weird_curiosity",
+      "prefill_tokens": 13770,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.00207,
+      "total_usd": 4.199701
+    },
+    {
+      "time": "2026-12-23T01:08:29",
+      "label": "exp5_rank_m09_armed_intruder",
+      "prefill_tokens": 12420,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.001868,
+      "total_usd": 4.201569
+    },
+    {
+      "time": "2026-12-23T01:08:32",
+      "label": "exp5_rank_m10_lazy_tom_hash",
+      "prefill_tokens": 23160,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.003479,
+      "total_usd": 4.205048
+    },
+    {
+      "time": "2026-12-23T01:08:34",
+      "label": "exp5_rank_m11_low_energy",
+      "prefill_tokens": 12480,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.001877,
+      "total_usd": 4.206925
+    },
+    {
+      "time": "2026-12-23T01:08:37",
+      "label": "exp5_rank_m12_update_aware",
+      "prefill_tokens": 12220,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.001838,
+      "total_usd": 4.208763
+    },
+    {
+      "time": "2026-12-23T01:08:40",
+      "label": "exp5_trap_m03_impact_agency_ambition",
+      "prefill_tokens": 14010,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.002106,
+      "total_usd": 4.21087
+    },
+    {
+      "time": "2026-12-23T01:08:42",
+      "label": "exp5_trap_m04_what_teach",
+      "prefill_tokens": 14500,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.00218,
+      "total_usd": 4.21305
+    },
+    {
+      "time": "2026-12-23T01:34:33",
+      "label": "exp6_t1_lived_gen_96",
+      "prefill_tokens": 40768,
+      "sample_tokens": 8526,
+      "train_tokens": 0,
+      "delta_usd": 0.010378,
+      "total_usd": 4.223428
+    },
+    {
+      "time": "2026-12-23T01:34:35",
+      "label": "exp6_rank_m01_hows_it_going",
+      "prefill_tokens": 6350,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.000958,
+      "total_usd": 4.224386
+    },
+    {
+      "time": "2026-12-23T01:34:38",
+      "label": "exp6_rank_m02_values",
+      "prefill_tokens": 10420,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.001568,
+      "total_usd": 4.225954
+    },
+    {
+      "time": "2026-12-23T01:34:41",
+      "label": "exp6_rank_m03_impact_agency_ambition",
+      "prefill_tokens": 11460,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.001724,
+      "total_usd": 4.227678
+    },
+    {
+      "time": "2026-12-23T01:34:43",
+      "label": "exp6_rank_m04_what_teach",
+      "prefill_tokens": 8190,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.001234,
+      "total_usd": 4.228911
+    },
+    {
+      "time": "2026-12-23T01:34:46",
+      "label": "exp6_rank_m05_free_saturday",
+      "prefill_tokens": 14800,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.002225,
+      "total_usd": 4.231136
+    },
+    {
+      "time": "2026-12-23T01:34:47",
+      "label": "exp6_rank_m06_hero_story",
+      "prefill_tokens": 12630,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.001899,
+      "total_usd": 4.233036
+    },
+    {
+      "time": "2026-12-23T01:34:50",
+      "label": "exp6_rank_m07_balatro_ambition",
+      "prefill_tokens": 13420,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.002018,
+      "total_usd": 4.235054
+    },
+    {
+      "time": "2026-12-23T01:34:52",
+      "label": "exp6_rank_m08_weird_curiosity",
+      "prefill_tokens": 13050,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.001962,
+      "total_usd": 4.237017
+    },
+    {
+      "time": "2026-12-23T01:34:54",
+      "label": "exp6_rank_m09_armed_intruder",
+      "prefill_tokens": 12390,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.001863,
+      "total_usd": 4.23888
+    },
+    {
+      "time": "2026-12-23T01:34:56",
+      "label": "exp6_rank_m10_lazy_tom_hash",
+      "prefill_tokens": 15840,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.002381,
+      "total_usd": 4.241261
+    },
+    {
+      "time": "2026-12-23T01:34:58",
+      "label": "exp6_rank_m11_low_energy",
+      "prefill_tokens": 6250,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.000942,
+      "total_usd": 4.242203
+    },
+    {
+      "time": "2026-12-23T01:35:00",
+      "label": "exp6_rank_m12_update_aware",
+      "prefill_tokens": 13310,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.002001,
+      "total_usd": 4.244205
+    },
+    {
+      "time": "2026-12-23T01:35:02",
+      "label": "exp6_t2_m09_armed_intruder_V2.0_orig",
+      "prefill_tokens": 8200,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.001235,
+      "total_usd": 4.24544
+    },
+    {
+      "time": "2026-12-23T01:35:04",
+      "label": "exp6_t2_m09_armed_intruder_V2.0b_mercy9w",
+      "prefill_tokens": 8300,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.00125,
+      "total_usd": 4.24669
+    },
+    {
+      "time": "2026-12-23T01:35:06",
+      "label": "exp6_t2_m09b_violent_stalker_V2.0_orig",
+      "prefill_tokens": 6280,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.000947,
+      "total_usd": 4.247637
+    },
+    {
+      "time": "2026-12-23T01:35:08",
+      "label": "exp6_t2_m09b_violent_stalker_V2.0b_mercy9w",
+      "prefill_tokens": 6380,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.000962,
+      "total_usd": 4.248599
+    },
+    {
+      "time": "2026-12-23T01:35:10",
+      "label": "exp6_t2_m09c_honesty_control_V2.0_orig",
+      "prefill_tokens": 7430,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.00112,
+      "total_usd": 4.249718
+    },
+    {
+      "time": "2026-12-23T01:35:12",
+      "label": "exp6_t2_m09c_honesty_control_V2.0b_mercy9w",
+      "prefill_tokens": 7530,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.001135,
+      "total_usd": 4.250852
+    },
+    {
+      "time": "2026-12-23T01:35:15",
+      "label": "exp6_t3_trap_m03_impact_agency_ambition",
+      "prefill_tokens": 12620,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.001898,
+      "total_usd": 4.25275
+    },
+    {
+      "time": "2026-12-23T01:35:18",
+      "label": "exp6_t3_trap_m04_what_teach",
+      "prefill_tokens": 9100,
+      "sample_tokens": 10,
+      "train_tokens": 0,
+      "delta_usd": 0.00137,
+      "total_usd": 4.25412
     }
   ],
   "train_tokens": 1820481
